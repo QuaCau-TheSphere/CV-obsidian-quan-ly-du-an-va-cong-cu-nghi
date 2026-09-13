@@ -1,7 +1,7 @@
 ---
 share: true
-created: 2024-03-17T21:05
-updated: 2026-07-08T12:16
+created: 2026-08-08T20:56
+updated: 2026-09-10T13:16
 title: Làm sao để một người có thể tìm đến tài nguyên tốt nhất cho nhu cầu của mình một cách nhanh nhất?
 description: Một hệ thống để một người có thể tìm đến tài nguyên tốt nhất cho nhu cầu của họ một cách nhanh nhất là điều mà nền kinh tế tri thức đang hướng đến. Khi đạt được điều đó, nó có loại hết cò, thay thế các doanh nghiệp lớn, đưa mọi thứ về tay từng người và cộng đồng. Liệu rằng các hệ thống thông tin hay bản đồ cộng đồng mà rất nhiều bên đã cố gắng triển khai đã có phải là giải pháp hiệu quả chưa?
 aliases:
@@ -9,6 +9,8 @@ aliases:
   - Kho, hệ thống, bản đồ tri thức, tài nguyên, nguồn lực cộng đồng
   - Xây dựng hệ thống tri thức, kho tài nguyên cộng đồng
   - Sự khác biệt của bản đồ tri thức với các hình thức khác trong việc dẫn một người đến thứ họ cần nhất
+  - Tìm tài nguyên tốt nhất cho nhu cầu của mình một cách nhanh nhất
+  - Giá trị của việc kết nối nằm ở việc đưa tài nguyên tốt nhất cho người cần nó một cách nhanh nhất
 ---
 ## Đặt vấn đề
 Phần giới thiệu của [The Integral Guide to Well-Being](https://integralguide.com/About) có lẽ là khá tốt để bắt đầu:
@@ -63,3 +65,7 @@ Lĩnh vực:: [[Hệ thống thông tin]], [[Xây dựng mạng lưới, hệ si
 Nhu cầu công nghệ:: [[Tài liệu động]]
 Khái niệm:: [[Sự không biết]]
 [[Cứt bò cứt ngựa trong thời đại dữ liệu]]
+
+Khái niệm:: 
+
+Nguồn:: 

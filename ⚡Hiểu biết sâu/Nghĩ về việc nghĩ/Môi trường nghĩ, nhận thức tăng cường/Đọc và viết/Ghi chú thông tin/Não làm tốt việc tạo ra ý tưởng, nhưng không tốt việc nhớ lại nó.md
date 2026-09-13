@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-07-03T21:43
-updated: 2026-07-03T22:09
+updated: 2026-09-02T16:02
 ---
 Khái niệm:: [[⚡Hiểu biết sâu/Ξ Khái niệm/Nhận thức/Ý tưởng|Ý tưởng]], [[Trí nhớ, ký ức]]
 Nguồn:: ![Obsidian for Writers - YouTube](https://www.youtube.com/watch?v=BTuGvfQGOrY)

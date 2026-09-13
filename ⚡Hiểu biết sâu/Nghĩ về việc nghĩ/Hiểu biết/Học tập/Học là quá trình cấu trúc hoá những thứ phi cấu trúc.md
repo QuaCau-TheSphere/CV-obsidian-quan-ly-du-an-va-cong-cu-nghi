@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2023-09-05T16:17
-updated: 2026-06-01T19:38
+updated: 2026-09-05T20:21
 ---
 Khái niệm:: [[Cấu trúc]]
 “Vấn đề có cấu trúc” và “vấn đề phi cấu trúc” được phân biệt bằng mức độ hiểu biết của người giải quyết vấn đề về cấu trúc, quy luật, quy tắc, khái niệm và tham số của các vấn đề đó.
@@ -19,3 +19,4 @@ Nguồn:: [Tiếp cận có cấu trúc và tiếp cận phi cấu trúc: Bạn 
 [[Kiến thức là các niềm tin đúng có cơ sở]]
 [[Việc quản lý công việc thường cần một cấu trúc]]
 [[Hiểu là khả năng tự giải trình vì sao mình tin vào một kết luận, khả năng cân nhắc các phản ví dụ và sự sẵn sàng tự hiệu chỉnh sau những phản biện hợp lý]]
+[[Sự hiểu đòi hỏi phải bỏ công tương tác]]

@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-01-16T12:53
-updated: 2026-07-16T01:09
+updated: 2026-09-05T20:09
 blog: working
 aliases:
   - Người làm dữ liệu nói gì về các hạn chế của dữ liệu?
@@ -176,7 +176,7 @@ quadrantChart
 | Thu thập thực địa | `Không đủ nguồn lực` | `Không đủ nguồn lực` |
 | Xử lý tính toán   |                      |                      |
 ![[Dữ liệu đến từ sự định lượng của con người chỉ sử dụng thống kê. Dữ liệu từ sự đo lường các đại lượng vật lý dùng cả các loại toán khác 2026-03-04 15.51.45.excalidraw]]
-[[Ngành khoa học dữ liệu còn nhiều thuật ngữ không có sự ổn định về nghĩa]]. Thậm chí có người còn cho rằng [[cái gọi là khoa học dữ liệu đúng ra chỉ là kỹ thuật dữ liệu]]. (Giống như không có khoa học phần mềm mà chỉ có kỹ thuật phần mềm.) Cho nên không có một loại người làm dữ liệu duy nhất để bàn về quan điểm của họ, mà phải biết là mình đang nói về loại người làm dữ liệu nào. Và loại người làm dữ liệu nào phụ thuộc vào bài toán dữ liệu nào họ thường giải quyết. Mỗi loại bài toán sẽ có nguồn gốc dữ liệu và cách sử dụng chúng khác nhau, dẫn đến cách tư duy khi giải quyết chúng cũng khác nhau.
+[[Ngành khoa học dữ liệu còn nhiều thuật ngữ không có sự ổn định về nghĩa]]. Thậm chí có người còn cho rằng [[Cái gọi là khoa học dữ liệu đúng ra chỉ là kỹ thuật dữ liệu]]. (Giống như không có khoa học phần mềm mà chỉ có kỹ thuật phần mềm.) Cho nên không có một loại người làm dữ liệu duy nhất để bàn về quan điểm của họ, mà phải biết là mình đang nói về loại người làm dữ liệu nào. Và loại người làm dữ liệu nào phụ thuộc vào bài toán dữ liệu nào họ thường giải quyết. Mỗi loại bài toán sẽ có nguồn gốc dữ liệu và cách sử dụng chúng khác nhau, dẫn đến cách tư duy khi giải quyết chúng cũng khác nhau.
 
 Phân tích thống kê truyền thống tiếp tục _phương pháp suy diễn_ khi tìm kiếm mối quan hệ trong bộ dữ liệu. Trí tuệ nhân tạo, như hệ chuyên gia, và các kỹ thuật học máy tiếp tục dùng quy nạp để phát hiện các khuôn mẫu về mối quan hệ trong bộ dữ liệu. Lập luận suy diễn là quá trình như Aristotle về phân tích dữ liệu chi tiết, tính số đo, và tạo nên kết luận dựa trên kiến thức toán học về độ đo. Quy nạp là quá trình như Plato về sử dụng thông tin trong bộ dữ liệu tạo nên kết luận tổng quát, dù không hoàn toàn trực tiếp chứa các dữ liệu đầu vào. Phương pháp khoa học theo tiếp cận quy nạp, nhưng có nhiều yếu tố như tiếp cận Aristotle trong những bước thực hiện đầu.
 

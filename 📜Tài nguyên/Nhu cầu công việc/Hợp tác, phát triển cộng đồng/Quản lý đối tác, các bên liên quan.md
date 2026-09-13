@@ -1,10 +1,10 @@
 ---
 share: true
 created: 2023-05-26T14:51
-updated: 2026-07-03T22:29
+updated: 2026-08-14T21:05
 ---
 Nhu cầu công việc:: [[Nắm bắt hoạt động của nhau]], [[Thúc đẩy sự hợp tác giữa các thành viên trong mạng lưới]]
-Nhu cầu công nghệ:: [[Tạo đồ thị mạng lưới, hệ thống phi tuyến]], [[Tài liệu động]]
+Nhu cầu công nghệ:: [[Tạo đồ thị mạng lưới, hệ thống phi tuyến]], [[Tài liệu động]], [[Quản lý việc chat]]
 Lĩnh vực:: [[Xây dựng mạng lưới, hệ sinh thái]]
 
 ![[A SURVEY OF STAKEHOLDER VISUALIZATION APPROACHES.pdf]]

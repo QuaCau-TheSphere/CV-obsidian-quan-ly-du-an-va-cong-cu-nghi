@@ -1,10 +1,10 @@
 ---
 share: true
 created: 2024-09-03T01:22
-updated: 2026-01-14T13:11
+updated: 2026-08-14T21:07
 ---
 Lĩnh vực:: 
-Nhu cầu công nghệ::
+Nhu cầu công nghệ:: [[Quản lý việc chat]]
 - [[Nơi gặp mặt trực tiếp|Kho địa điểm để chọn nơi gặp mặt]]
 - [[Các công việc tổ chức một buổi họp]]
 - [[Kinh nghiệm setup khi có cả online và offline]]

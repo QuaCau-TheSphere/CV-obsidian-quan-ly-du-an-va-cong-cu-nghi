@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2023-09-05T16:17
-updated: 2026-01-14T13:11
+updated: 2026-08-14T21:07
 ---
 Lĩnh vực:: 
 Nhu cầu công nghệ:: [[Tạo dashboard]], [[Tài liệu động]]

@@ -2,7 +2,7 @@
 share: true
 created: 2025-05-26T19:55
 description: Ngoài việc viết ra thì còn có thể làm được những gì?
-updated: 2026-07-16T00:40
+updated: 2026-07-27T17:54
 ---
 Ngoài việc viết ra thì còn có thể làm được những gì? 
 - [[Minh hoạ dữ liệu không nhất thiết phải chính xác, mà chỉ cần đủ để đặt câu hỏi]]
@@ -24,7 +24,7 @@ Kể cả khi là viết chữ thì quan trọng vẫn là tình tiết hoặc �
 	- Ảnh trong phim
 	- Meme
 	- [Nhiếp ảnh ý niệm](https://vi.wikipedia.org/wiki/Nhi%E1%BA%BFp_%E1%BA%A3nh_%C3%BD_ni%E1%BB%87m): [World Press Photo](https://www.worldpressphoto.org/)
-	- Các trường phái hội họa: [Saatchi Art](https://www.saatchiart.com/), [Avant Arte](https://avantarte.com/), [nghệ thuật tạo sinh](https://avantarte.com/insights/guides/what-is-generative-art)
+	- Các trường phái hội họa: [Saatchi Art](https://www.saatchiart.com/), [Avant Arte](https://avantarte.com/), [nghệ thuật tạo sinh](https://avantarte.com/insights/guides/what-is-generative-art), [The Last Museum](https://lastmuseum.com/)
 	- Graphic design
 - [[Truyện tranh kiến thức]], [comics journalism](https://en.wikipedia.org/wiki/Comics_journalism)
 - Phim tài liệu, video giáo dục

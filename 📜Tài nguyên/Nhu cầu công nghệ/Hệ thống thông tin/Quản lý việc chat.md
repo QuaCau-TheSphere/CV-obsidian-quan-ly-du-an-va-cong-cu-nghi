@@ -1,13 +1,14 @@
 ---
 share: true
 created: 2026-07-03T15:10
-updated: 2026-07-03T22:29
+updated: 2026-08-14T21:08
 ---
 Đáp ứng cho nhu cầu công việc: `=filter(this.file.inlinks, (i) => contains(i.nhu-cầu-công-nghệ, [[]]))`
 
 Lĩnh vực:: 
 Giải pháp kỹ thuật:: 
 [Matrix.org - Bridges](https://matrix.org/ecosystem/bridges/)
+[[Lấy thông báo từ các chương trình]]
 [Tasker Webhook Log](https://anxin.quacau.deno.net/)
 
 ```dataview
@@ -20,9 +21,11 @@ WHERE file.name != this.file.name
 [[Sự giàu có về thông tin tạo ra sự nghèo đói về chú ý]]
 ![The Lost Discipline of the Alarm: What Notification Design Forgot - YouTube](https://youtu.be/Ira28fgSF7M?si=g7EDSswXs3JxAA7I)
 
+
 AI mastermind 
 notisaver 
 [Tasker Share](https://taskernet.com/shares/?user=AS35m8lzsj4d9AypQpFbngaGm31G9aDGS2iHxuemGuaJEbTFdhTS9XhDmhTOWhnwKalKBPQ5&id=Profile%3AWebhook+Momo)
+
 ## [[Viết tài liệu đặc tả yêu cầu]]
 ### Đề bài
 - Giảm lệ thuộc vào mình

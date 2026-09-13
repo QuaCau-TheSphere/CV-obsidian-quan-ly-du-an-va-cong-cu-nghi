@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2023-10-28T22:40
-updated: 2026-07-14T11:58
+updated: 2026-09-06T12:43
 ---
 > [!info] Bài chi tiết
 >[[Mô tả dự án|Phá vỡ silo thông tin, nắm bắt nhu cầu các bên và sử dụng các nguồn tài nguyên cộng đồng hiệu quả: vai trò của các phần mềm ghi chú động lưu dữ liệu tại máy người dùng và ở định dạng đơn giản]]
@@ -15,7 +15,7 @@ updated: 2026-07-14T11:58
 
 Dự án mong muốn:
 - Giảm gánh nặng nhận thức trong việc quản lý và chia sẻ dữ liệu dự án, 
-- Xây dựng hệ sinh thái nơi các thành viên có thể đóng góp dữ liệu một cách thụ động và tự động vào các cơ sở dữ liệu chung
+- Xây dựng được các hệ sinh thái mà ở đó mọi người có thể đóng góp dữ liệu vào các cơ sở dữ liệu chung với ít chi phí nhận thức nhất
 - Tăng khả năng hợp tác và phát triển ý tưởng mới của đối tượng thụ hưởng với ít nỗ lực hơn
 - [[Làm sao để một người có thể tìm đến tài nguyên tốt nhất cho nhu cầu của mình một cách nhanh nhất]], giúp mọi người [[Làm sao để tìm được thứ cần tìm khi không biết từ khóa chính xác của nó|tìm được thứ cần tìm khi không biết từ khoá chính xác của nó]]
 

@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-02-03T13:34
-updated: 2026-06-01T19:38
+updated: 2026-09-05T20:20
 ---
 Khái niệm:: [[Hiểu]]
 
@@ -14,3 +14,4 @@ Sự hiểu chỉ đạt đến chiều sâu khi ta dám dấn thân vào cuộc
 Trích từ:: [Cái bẫy của nền giáo dục ám ảnh các chỉ số](https://tiasang.com.vn/cai-bay-cua-nen-giao-duc-am-anh-cac-chi-so-5006919.html)
 
 [[Học là quá trình cấu trúc hoá những thứ phi cấu trúc]]
+[[Sự hiểu đòi hỏi phải bỏ công tương tác]]

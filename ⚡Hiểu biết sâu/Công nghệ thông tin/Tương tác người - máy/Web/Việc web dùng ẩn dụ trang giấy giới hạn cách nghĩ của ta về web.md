@@ -1,9 +1,9 @@
 ---
 share: true
 created: 2023-05-26T14:51
-updated: 2026-06-02T20:16
+updated: 2026-09-13T14:02
 ---
-Khái niệm:: [[Ẩn dụ]], [[Web]]
+Khái niệm:: [[Ẩn dụ]], [[⚡Hiểu biết sâu/Ξ Khái niệm/Web]]
 Lý do:: [[Ẩn dụ tô đậm những tính chất chung và ẩn đi những tính chất không chung]]
 Nguồn:: [[Maggie Appleton]], [Metaphors We Web By](https://maggieappleton.com/metaphors-web)
 

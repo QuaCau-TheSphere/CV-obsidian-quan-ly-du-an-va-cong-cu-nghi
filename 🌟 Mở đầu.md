@@ -6,7 +6,7 @@ aliases:
   - Homepage
   - Trang chủ
 created: 2023-06-25T19:58
-updated: 2026-05-12T23:39
+updated: 2026-09-13T14:07
 ---
 ![[logo.svg|200]]
 
@@ -24,4 +24,4 @@ Sau khi đọc xong những điều này, hiện có những câu hỏi nào xu�
 | Tôi cần thành thạo thêm những công cụ gì để dự án của tôi được trôi chảy?                     | How          | Biết là mình không biết       | [[📜Tài nguyên]]              |
 | Hmm, bản chất của những vấn đề này là gì? Còn những gì tôi không biết là tôi không biết?      | Why          | Không biết là mình không biết | [[⚡Hiểu biết sâu]]           |
 
-[[Nơi này là nơi nào？|Nơi này là nơi nào?]] | [[Mọi người hay thảo luận ở đâu？|Mọi người hay thảo luận ở đâu?]] | [[Tôi có thể giúp gì|Tôi có thể giúp gì?]] 
+[[Nơi này là nơi nào？|Nơi này là nơi nào?]] | [[Mọi người hay thảo luận ở đâu|Mọi người hay thảo luận ở đâu?]] | [[Tôi có thể giúp gì|Tôi có thể giúp gì?]] 

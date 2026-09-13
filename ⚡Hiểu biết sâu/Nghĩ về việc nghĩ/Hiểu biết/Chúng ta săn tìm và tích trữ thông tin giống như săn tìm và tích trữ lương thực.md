@@ -1,10 +1,13 @@
 ---
 share: true
 created: 2023-06-07T16:24
-updated: 2026-06-01T19:38
+updated: 2026-09-05T20:21
 ---
 [[Hiểu biết không chỉ để mình làm một cái gì đó, mà còn để mình không làm một cái gì đó]]
 [[Hiểu biết sâu làm ta thấy khoái cảm]]
+[[Việc thu thập tài nguyên tạo cảm giác hữu ích hơn là sự hữu ích thực sự của tài nguyên]]
+[[Muốn thấy điều không biết là mình không biết thì cần phải ở trạng thái khám phá]]
+[[Kinh nghiệm mua sách giấy]]
 
 "[Informavores](https://en.wikipedia.org/wiki/Informavore "Informavore")" constantly make decisions on what kind of information to look for, whether to stay at the current site to try to find additional information or whether they should move on to another site, which path or link to follow to the next information site, and when to finally stop the search. Although human cognition is not a result of evolutionary pressure to improve Web use, survival-related traits to respond quickly on partial information and reduce energy expenditures force them to optimize their searching behavior and, simultaneously, to minimize the thinking required.
 
@@ -20,6 +23,5 @@ Some tendencies in the behaviour of web users are easily understood from the inf
 
 Attempts have been made to develop computational cognitive models to characterize information foraging behavior on the Web.[[3]](https://en.wikipedia.org/wiki/Information_foraging#cite_note-3)[[4]](https://en.wikipedia.org/wiki/Information_foraging#cite_note-4)[[5]](https://en.wikipedia.org/wiki/Information_foraging#cite_note-5) These models assume that users perceive relevance of information based on some measures of information scent, which are usually derived based on statistical techniques that extract semantic relatedness of words from large text databases. Recently these information foraging models have been extended to explain social information behavior.[[6]](https://en.wikipedia.org/wiki/Information_foraging#cite_note-6)[[7]](https://en.wikipedia.org/wiki/Information_foraging#cite_note-7)[[8]](https://en.wikipedia.org/wiki/Information_foraging#cite_note-8) See also [models of collaborative tagging](https://en.wikipedia.org/wiki/Models_of_collaborative_tagging "Models of collaborative tagging").
 
-	
 Nguồn:: [Information foraging - Wikipedia](https://en.wikipedia.org/wiki/Information_foraging)
 [Informavore - Wikipedia](https://en.wikipedia.org/wiki/Informavore)

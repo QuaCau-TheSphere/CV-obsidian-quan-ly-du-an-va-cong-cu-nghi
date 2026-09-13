@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2025-05-06T12:52
-updated: 2026-06-27T18:11
+updated: 2026-09-08T13:12
 description: Nó khác gì với những dự án tương tự khác? Nó chấp nhận những đánh đổi nào?
 aliases:
   - Động lực
@@ -85,7 +85,7 @@ Khi cần trung tâm hóa thì mới
 
 Ở ngay trong hệ thống dữ liệu
 [[Việc đổi mới sáng tạo bắt đầu bằng việc mỗi người có thể tự mình điều khiển được máy tính, chứ không phải có thêm một sản phẩm no code hay AI nữa]]
-[[Những người tự thấy mình ngu công nghệ đơn giản là vì họ không được trao quyền tự trị dữ liệu]]
+[[Những người tự thấy mình ngu công nghệ đơn giản là vì đã lâu rồi họ không có được cảm giác mình được làm chủ dữ liệu của mình]]
 
 Trung tâm hoá. Giảm gánh nặng cho người kế thừa
 Trung tâm hoá dữ liệu. Nếu chỉ cho mình thôi thì đơn giản

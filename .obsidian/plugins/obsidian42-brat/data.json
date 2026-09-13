@@ -3,7 +3,12 @@
     "blacksmithgu/datacore/",
     "Lisandra-dev/obsidian-snippet-downloader"
   ],
-  "pluginSubListFrozenVersion": [],
+  "pluginSubListFrozenVersion": [
+    {
+      "repo": "Lisandra-dev/obsidian-snippet-downloader",
+      "version": ""
+    }
+  ],
   "themesList": [],
   "updateAtStartup": true,
   "updateThemesAtStartup": false,
@@ -13,6 +18,9 @@
   "loggingVerboseEnabled": false,
   "debuggingMode": true,
   "notificationsEnabled": true,
+  "globalTokenName": "",
   "personalAccessToken": "",
+  "selectLatestPluginVersionByDefault": false,
+  "allowIncompatiblePlugins": false,
   "ribbonIconEnabled": true
 }

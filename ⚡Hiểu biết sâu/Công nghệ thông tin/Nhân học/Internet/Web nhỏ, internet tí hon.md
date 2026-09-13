@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2025-11-29T11:15
-updated: 2026-05-12T23:39
+updated: 2026-08-14T16:28
 aliases:
   - small web
   - cozy web
@@ -15,3 +15,4 @@ aliases:
 [[Những nơi khó chỉ mục được là những nơi gặp được nhiều cuộc trò chuyện lành mạnh|Thuyết rừng âm u của web]]
 [Slow Social and the CozyWeb](https://www.socialroots.io/slow-social-and-the-cozyweb/)
 [[Internet không được thiết kế để đảm bảo sự tin tưởng ngay từ đầu|Internet không được thiết kế để đảm bảo sự tin tưởng, vì nó vốn để được dùng trong một cộng đồng nhỏ các trường đại học và cơ quan chính phủ, và người tạo ra nó không dự đoán được là nó sẽ phát triển mạnh]]
+[[Một trong những lý do chính khiến mọi người dùng nền tảng là vì chúng có UX tốt]]

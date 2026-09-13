@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2023-09-05T16:17
-updated: 2026-01-14T13:11
+updated: 2026-09-05T20:24
 ---
 [[Thúc đẩy sự hợp tác giữa các thành viên trong mạng lưới]]
 Nhưng dù là dùng giải pháp nào thì điểm chung đều là dữ liệu nằm trên nền tảng của đơn vị quản lý, và người quản trị sẽ gánh hết toàn bộ khâu nhập liệu. Điều này làm cho các thành viên còn lại phụ thuộc vào họ, và họ trở thành một trung tâm, dù cho mong muốn xây dựng hệ thống này ban đầu là để tạo ra một môi trường phi trung tâm.
@@ -9,7 +9,7 @@ Nhưng dù là dùng giải pháp nào thì điểm chung đều là dữ liệu
 Đã gọi là tài nguyên cho cộng đồng thì phải được cộng đồng nuôi sống, và nó cần được thể hiện ở việc từng thành viên phải 
 [[Nền tảng đẩy việc ra quyết định vào trung tâm. Giao thức đẩy việc quyết định ra rìa mạng lưới]]
 
-Mà [[việc trung tâm hóa việc lưu trữ dữ liệu trên máy chủ sẽ lấy đi autonomy và agency của người dùng cuối]]. Khi 
+Mà [[Việc trung tâm hóa việc lưu trữ dữ liệu trên máy chủ sẽ lấy đi autonomy và agency của người dùng cuối]]. Khi 
 Nhưng hiệu quả hơn cả có lẽ là không sử dụng web tĩnh mà sử dụng giao thức [Murmurations](https://murmurations.network/). Tổ chức xây dựng danh bạ có thể tạo profile giúp thành viên của mình.
 
 Dù có thu phí , nếu không thì rồi sẽ bị lạc hậu. 

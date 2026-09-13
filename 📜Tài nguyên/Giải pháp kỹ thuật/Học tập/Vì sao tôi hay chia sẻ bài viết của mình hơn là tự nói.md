@@ -2,7 +2,7 @@
 share: true
 blog: working
 created: 2026-05-31T17:01
-updated: 2026-07-22T20:46
+updated: 2026-09-03T13:31
 description: "Có 2 lý do chính: (1) Việc viết giúp diễn đạt được ý tốt hơn là nói. (2) Việc đưa liên kết không phải chỉ là để đọc bài viết, mà còn là để khám phá một sân chơi"
 title: Vì sao tôi hay chia sẻ bài viết của mình hơn là tự nói?
 ---
@@ -41,6 +41,7 @@ Có bạn nói với tôi là tôi thử đi học public speaking. Nhưng có v
 
 [[Viết làm suy nghĩ không còn là vô hình]]. [[Viết cho phép ta nghĩ về sự nghĩ|nó cho phép ta nghĩ về sự nghĩ]]. Có thể nói [[sự phát minh ra việc viết phát minh ra việc lập luận]].
 
+Việc quan trọng nhất thì sẽ luôn ở đằng sau đầu, nên những vấn đề còn lại thường không dành tài nguyên nhận thức nhiều
 ## Việc đưa liên kết không phải chỉ là để đọc bài viết, mà còn là để khám phá một sân chơi
 Việc toàn bộ câu trả lời được thu gọn lại chỉ còn bằng một liên kết làm đoạn chat gọn hơn, nhưng lại cho tôi nhiều không gian để triển khai lập luận cũng như có nhiều phương thức định dạng văn bản 
 
@@ -57,7 +58,7 @@ Có cập nhật gì thì họ cũng luôn được biết mà không cần ph�
 [[Khu vườn số luôn phát triển và thay đổi. Nó không bao giờ có trạng thái hoàn thành]]
 [Living document](https://en.wikipedia.org/wiki/Living_document)
 
-[[Sự khác biệt giữa các nền tảng viết trên mạng]]
+[[Facebook cho cảm giác rằng điều ta sắp nói ra đã lỗi thời. Substack cho cảm giác rằng ta là người đầu tiên truyền tải đến người theo dõi]]
 ## Các lý do khác
 Nguồn sự thật duy nhất [Single source of truth](https://en.wikipedia.org/wiki/Single_source_of_truth)
 [Don't repeat yourself](https://en.wikipedia.org/wiki/Don't_repeat_yourself)

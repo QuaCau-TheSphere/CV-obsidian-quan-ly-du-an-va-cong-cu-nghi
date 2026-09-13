@@ -2,7 +2,7 @@
 share: true
 blog: working
 created: 2026-07-01T12:07
-updated: 2026-07-18T18:04
+updated: 2026-09-03T21:58
 title: Làm sao để có một buổi khai vấn (mentor) tốt?
 description: Làm sao để biết được điều mình cần biết mà không biết?
 ---
@@ -115,3 +115,8 @@ Còn không thì với nhu cầu nhỏ thì dùng web tĩnh có lợi về lâu 
 WordPress ra đời năm 2003. 21 năm đã trôi qua, và công nghệ web cũng đã có nhiều thứ mới. Thời điểm đó không có Git, Node, Stack Overflow, VS Code, Astro, Obsidian, LLM. Những cái tên mình liệt kê ra ở đây có thể bạn không hiểu nó là gì, nhưng chúng đã làm cho việc sử dụng web tĩnh trở nên nhẹ nhàng hơn, hoặc có nhiều lợi ích hơn. Nhưng kể cả là ngay bây giờ, khi đã có những công cụ đó, thì mình vẫn phải thừa nhận là với người không biết gì thì đi bước đầu tiên bằng WordPress vẫn dễ hơn đi bước đầu tiên bằng web tĩnh. 
 
 Điều mình muốn nhấn mạnh, với tư cách là một người đã có một lượng trải nghiệm không tí trong lĩnh vực lập trình web, là WordPress sẽ làm những bước đi tiếp theo của bạn kém thoải mái hơn nhiều. Tương tự việc [[các ERP được dựng sẵn không đủ khả năng đáp ứng những luồng làm việc và suy nghĩ đặc thù]], [[Việc lập trình ít trực giác hơn nhưng lại có nhiều đánh đổi hơn các ngành khác|có rất nhiều đánh đổi trong cái ngành công nghệ thông tin này]]. Hãy chọn loại đánh đổi nào đem lại hiệu quả nhất cho bạn.
+
+
+
+[Mentor - iMentor](https://imentor.vn/mentor/)
+[ABG Leadership Mentoring Lab](https://register.abg.edu.vn/abgmentoringlab)
