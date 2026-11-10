@@ -1,9 +1,9 @@
 ---
 share: true
 created: 2023-09-05T16:17
-updated: 2026-08-14T21:02
+updated: 2026-11-10T11:45
 ---
-Khái niệm:: [[Dữ liệu]]
+Khái niệm:: [[Email, chat]], [[Dữ liệu]]
 Hơn 11 giờ đêm, màn hình điện thoại của Hồng Vy vẫn sáng bởi thông báo từ gần 20 nhóm chat công việc và trò chuyện cá nhân đang đổ về.
 
 Với Vy, nhân viên sáng tạo nội dung cho một công ty quảng cáo ở quận 3, TP HCM, việc nhận tin nhắn công việc hay tán gẫu trong nhóm chat lúc nửa đêm đã là một phần tất yếu của cuộc sống suốt bốn năm nay. Nhiều khi "phát sợ khi thấy có tin nhắn" nhưng cô gái 28 tuổi vẫn phải mở điện thoại và đọc toàn bộ cuộc trò chuyện vì sợ bỏ lỡ tin quan trọng.
@@ -61,3 +61,5 @@ Còn với Hồng Vy, cô đang tập thói quen tắt và không trả lời ti
 **Quỳnh Nguyễn**
 
 Nguồn:: [Bội thực chat nhóm](https://vnexpress.net/boi-thuc-chat-nhom-4500761.html)
+
+Nhu cầu công nghệ:: [[Trích xuất và lọc thông tin từ các nền tảng nhắn tin]]

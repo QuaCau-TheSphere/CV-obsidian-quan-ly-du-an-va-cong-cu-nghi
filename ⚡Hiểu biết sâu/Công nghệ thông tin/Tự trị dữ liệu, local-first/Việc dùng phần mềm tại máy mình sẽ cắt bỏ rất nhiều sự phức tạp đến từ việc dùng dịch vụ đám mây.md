@@ -1,9 +1,7 @@
 ---
 share: true
 created: 2024-12-18T10:40
-updated: 2026-09-05T19:58
-aliases:
-  - local-first
+updated: 2026-10-03T12:38
 ---
 Khái niệm:: [[Phức tạp, phức hợp]]
 [[Sự phức tạp của code sẽ tự cân bằng nó]]

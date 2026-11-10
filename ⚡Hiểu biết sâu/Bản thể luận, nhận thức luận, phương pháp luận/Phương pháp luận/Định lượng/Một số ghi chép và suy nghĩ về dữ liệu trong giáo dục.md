@@ -5,7 +5,7 @@ created: 2026-07-11T22:11
 updated: 2026-08-05T19:17
 description: Dữ liệu trong quản lý chất lượng giáo dục. Các bước sử dụng dữ liệu. Nhận thức và thái độ của người dùng dữ liệu đối với các hạn chế của nó. Các yêu cầu chức năng cho một hệ thống quản trị
 ---
-Hôm nay ngày 11/7/2026 tôi tham gia buổi chuyên đề "Kể chuyện bằng dữ liệu trong giáo dục" do [Lớp học đổi mới](https://www.facebook.com/lophocdoimoi) tổ chức. Tôi biết tới buổi này do một người chị trong nhóm ABG đã mua vé nhưng bị mệt đột xuất nên nhường lại cho ai có hứng thú. Tôi tham gia vì muốn biết thêm về những mối quan tâm của một người làm giáo dục, trong đó có việc sử dụng dữ liệu. Có thể xem đây là một phần trong nghiên cứu của tôi với chủ đề [[Dữ liệu đến từ sự định lượng của con người chỉ sử dụng thống kê. Dữ liệu từ sự đo lường các đại lượng vật lý dùng cả các loại toán khác|Người làm dữ liệu nói gì về hạn chế của dữ liệu?]] (Dữ liệu ở đây là nói tắt của dữ liệu định lượng.) 
+Hôm nay ngày 11/7/2026 tôi tham gia buổi chuyên đề "Kể chuyện bằng dữ liệu trong giáo dục" do [Lớp học đổi mới](https://www.facebook.com/lophocdoimoi) tổ chức. Tôi biết tới buổi này do một người chị trong nhóm cựu học viên ABG đã mua vé nhưng bị mệt đột xuất nên nhường lại cho ai có hứng thú. Tôi tham gia vì muốn biết thêm về những mối quan tâm của một người làm giáo dục, trong đó có việc sử dụng dữ liệu. Có thể xem đây là một phần trong nghiên cứu của tôi với chủ đề [[Dữ liệu đến từ sự định lượng của con người chỉ sử dụng thống kê. Dữ liệu từ sự đo lường các đại lượng vật lý dùng cả các loại toán khác|Người làm dữ liệu nói gì về hạn chế của dữ liệu?]] (Dữ liệu ở đây là nói tắt của dữ liệu định lượng.) 
 
 Bài viết này không tổng hợp những gì đã diễn ra trong buổi trình bày, mà là tổng hợp những gì đã diễn ra trong đầu tôi, dựa trên những gì đã diễn ra trong buổi trình bày cùng với những gì tôi nghiên cứu thêm hoặc đã làm trước đó. Tôi không thu âm, ghi chép diễn biến buổi trình bày hay sử dụng mô hình ngôn ngữ lớn trong bất kỳ công đoạn nào. Có một khả năng là những ý như "chị Huyền nói" hay "anh Thiện chia sẻ" là tôi không nhớ đúng, dù tôi nghĩ khả năng này không cao. Vì thực ra ban đầu tôi không có ý tưởng sẽ đóng gói những ghi chú của mình thành một bài viết thế này; về tới nhà mới thấy việc viết ra như vậy sẽ tạo ra được nhiều tác động hơn. Tôi đoán văn bản này có thể được phân loại là một dạng điền dã nhân học nửa mùa. 
 
@@ -51,6 +51,8 @@ Tôi thấy có 3 dạng sử dụng dữ liệu được sử dụng:
 - Có thể được thử thách ở mức cao hơn
 
 Đây không hoàn toàn là những thứ tuyến tính. Nhưng các con số lại là tuyến tính, dù chúng không phải là như vậy. Khoảng cách từ điểm 7 lên điểm 8 có thể rất khác với khoảng cách từ điểm 8 lên điểm 9. Hoặc có thể có điểm 7.5 nhưng lại không có điểm 8.5. Nói theo ngôn ngữ thống kê, điểm số là thang đo khoảng, nhưng nó lại được dùng cho một thang đo danh nghĩa. Tức là râu ông này cắm cằm bà kia. Tôi thấy rằng việc làm này sẽ tạo ra nhiều ảo tưởng thống kê, không chỉ ở điểm số mà còn ở bất kỳ các thống kê nào dựa trên nó.
+
+(Nói theo ngôn ngữ toán học thì việc thiết lập một ánh xạ lên trục số từ một tập hợp là chưa đủ để có một không gian đo. Tôi đang suy nghĩ không biết liệu trong trường hợp ánh xạ đó không thỏa mãn tính cộng đếm được, hoặc khi không tạo được đại số σ trên tập đó thì phép đo vẫn cho ta thông tin hữu ích nào đó hay không.)
 
 Đánh giá giáo dục ([educational assessment](https://en.wikipedia.org/wiki/Educational_assessment)) là một mảng rộng mà tôi chưa tìm hiểu gì cả, nhưng nhìn thoáng qua một số barem hoặc [rubric](https://en.wikipedia.org/wiki/Rubric_(academic)) chấm điểm, tôi cảm giác chúng là một dạng của phương pháp phân tích quyết định đa tiêu chí (Multicriteria Decision Analysis – MCDA). Cách làm của nó là chấm điểm từng tiêu chí nhỏ, rồi gộp các con số đó lại thành một con số cuối cùng. [[Phân tích quyết định đa tiêu chí (MCDA) là phương pháp để tìm điểm đánh đổi tối ưu nhất, và có thể sắp xếp các lựa chọn theo thứ tự giảm dần|Phương pháp này có tác dụng tốt trong việc tìm lựa chọn tối ưu (cân bằng được các đánh đổi) và có thể sắp xếp các lựa chọn đó theo thứ tự từ trên xuống dưới.]] Nó rất phù hợp với các mục đích mang tính tuyển chọn như thi đại học hay phỏng vấn nhận việc. Nhưng tôi thấy mục đích của việc cho điểm học sinh hay giáo viên không phải là để chọn ai loại ai, mà là để có cách hỗ trợ họ phù hợp. Có vẻ như phương pháp này không được thiết kế cho mục đích như vậy.
 
@@ -174,3 +176,6 @@ Do buổi chuyên đề hướng tới tư duy sử dụng dữ liệu, để c�
 - Tránh được việc lệ thuộc ở người nhận, và ganh tị ở người không được nhận, từ đó phá vỡ cộng đồng?
 - Cho thứ họ cần, chứ không phải cho thứ mình muốn cho?
 - Đem lại sự thay đổi bền vững không?
+
+
+

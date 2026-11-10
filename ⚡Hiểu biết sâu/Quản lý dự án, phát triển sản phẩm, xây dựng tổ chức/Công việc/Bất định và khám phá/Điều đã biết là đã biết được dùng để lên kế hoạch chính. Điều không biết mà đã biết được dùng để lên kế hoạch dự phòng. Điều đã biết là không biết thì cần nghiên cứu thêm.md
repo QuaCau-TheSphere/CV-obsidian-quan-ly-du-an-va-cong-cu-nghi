@@ -5,7 +5,7 @@ updated: 2026-07-01T20:16
 aliases:
   - known, unknown
 ---
-Khái niệm:: [[Sự không biết]], [[Kế hoạch (khái niệm)|Kế hoạch]], [[Kiến thức]], [[⚡Hiểu biết sâu/Ξ Khái niệm/Nghiên cứu]]
+Khái niệm:: [[Sự không biết]], [[Kế hoạch (khái niệm)|Kế hoạch]], [[Kiến thức, tri thức]], [[⚡Hiểu biết sâu/Ξ Khái niệm/Nghiên cứu]]
 
 Giả sử bạn dự định mở một quán cà phê:
 

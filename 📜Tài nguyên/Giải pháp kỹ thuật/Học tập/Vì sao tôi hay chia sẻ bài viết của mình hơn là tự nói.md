@@ -2,7 +2,7 @@
 share: true
 blog: working
 created: 2026-05-31T17:01
-updated: 2026-09-03T13:31
+updated: 2026-09-29T14:43
 description: "Có 2 lý do chính: (1) Việc viết giúp diễn đạt được ý tốt hơn là nói. (2) Việc đưa liên kết không phải chỉ là để đọc bài viết, mà còn là để khám phá một sân chơi"
 title: Vì sao tôi hay chia sẻ bài viết của mình hơn là tự nói?
 ---
@@ -27,7 +27,7 @@ Mark Twain: [[Sự khác nhau giữa một từ gần đúng và một từ đú
 ![[Khả năng đưa ra câu trả lời tốt cho một câu hỏi.jpg]]
 The perfect word
 [[A problem well stated is half solved]]
-Việc nhớ được đầy đủ ý hơn cũng nằm trong ý này. [[Nhiều khi ta nhớ nơi lưu trữ thông tin hơn là chính thông tin đó]]. [[Trí nhớ tình tiết và thủ tục thường để não nhớ. Trí nhớ ngữ nghĩa và tương lai thường để cho não ngoài]]
+Việc nhớ được đầy đủ ý hơn cũng nằm trong ý này. [[Nhiều khi ta nhớ nơi lưu trữ thông tin hơn là chính thông tin đó]]. [[Trí nhớ tình tiết và thủ tục thường để não nhớ. Trí nhớ ngữ nghĩa và tương lai thường để cho bộ nhớ ngoài]]
 
 [[Có những vấn đề lúc cần nói ra thì không nghĩ ra nhưng vẫn cảm thấy chưa vét cạn]]
 Từ ngữ nhập nhằng, cùng một từ mà nhiều người lại có thể hiểu khác nhau.

@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2023-07-26T15:55
-updated: 2026-01-14T13:11
+updated: 2026-09-21T22:44
 aliases:
   - Kế hoạch tiếp thị các buổi đáp ứng nhu cầu học lập trình
 ---
@@ -55,5 +55,5 @@ Mục tiêu: Mỗi ngày có 4 người đọc hơn 50% bài
 [[09-11]] [[Facebook page QC]], [[Discord QC]]
 [[16-11]] [[Profile QC]] 
 [[06-02]] [[Dự án xã hội, NPO, nghiên cứu khoa học, nghệ thuật, hội hoạ]]
-[[Các buổi đáp ứng nhu cầu học cách sử dụng công cụ và tư duy lập trình cho nhu cầu công việc]]
+[[Các buổi thảo luận, định hướng, hỗ trợ giải pháp cho các nhu cầu công việc và công nghệ]]
 [[Giả thiết về đối tượng cần học cách lập trình]]

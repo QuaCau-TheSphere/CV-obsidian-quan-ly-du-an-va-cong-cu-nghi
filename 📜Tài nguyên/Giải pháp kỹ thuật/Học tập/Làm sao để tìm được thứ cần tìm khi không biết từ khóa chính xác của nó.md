@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2024-04-24T09:02
-updated: 2026-08-15T14:32
+updated: 2026-09-30T13:42
 title: Làm sao để tìm được thứ cần tìm khi không biết từ khóa chính xác của nó?
 aliases:
   - Đâu là nơi dễ gặp được từ khóa cần tìm nhất?
@@ -16,7 +16,7 @@ Thực ra trong rất nhiều trường hợp, thứ cản trở ta có được
 Dưới đây là các gợi ý được sắp xếp theo mức độ tiêu tốn năng lượng.
 
 ### Mô hình ngôn ngữ lớn
-[[LLM làm rất tốt việc gợi ý từ khoá]]. Tuy nhiên, nhớ rằng [[LLM là định dạng ảnh mờ của web]]. [[Việc truy xuất thông tin cần có accuracy, sourcing, consistency, and fragility. LLM không có những thứ đó]].
+[[LLM làm rất tốt việc gợi ý khái niệm mình đã hiểu nhưng quên mất tên]]. Nhưng nhớ rằng [[LLM là định dạng ảnh mờ của web]]. Nếu việc hiểu khái niệm đòi hỏi phải hiểu thêm những khái niệm liên quan khác thì thà goolge còn hơn. [[Việc truy xuất thông tin cần có accuracy, sourcing, consistency, and fragility. LLM không có những thứ đó]]
 
 ### Máy tìm kiếm
 Nhược điểm của việc này là không ít chủ đề bị tấn công bởi SEO rác. Có thể giảm thiểu điều này bằng việc [[Ẩn kết quả tìm kiếm rác trên Google]], tuy nhiên cũng chỉ hạn chế được phần nào. Hơn nữa, kể cả khi không bị SEO rác, thì cũng có khả năng [[❓Tác giả của một bài viết không bao giờ vét cạn được mọi từ khóa mà người đọc có thể sẽ nhập vào máy tìm kiếm để được gợi ý tới bài viết đó]].
@@ -100,9 +100,10 @@ Hoặc cũng có thể có câu trả lời rồi mà mình chưa biết. Nếu 
 
 ## Đọc thêm
 - [[Khai thác một từ khoá]]
+- [[Cách để tìm công cụ đúng nhu cầu của mình|Làm sao để tìm công cụ đúng nhu cầu của mình?]]
+- [[Làm sao để một người có thể tìm đến tài nguyên tốt nhất cho nhu cầu của mình một cách nhanh nhất|Làm sao để một người có thể tìm đến tài nguyên tốt nhất cho nhu cầu của họ một cách nhanh nhất?]] 
 - [Bản chất của sự mơ hồ](https://quảcầu.cc/ly-thuyet-ve-goc-nhin?utm_source=Vault+C+Obsidian%2C+quản+lý+dự+án+và+công+cụ+nghĩ+(Hiểu+biết+sâu)&utm_medium=Vault&utm_campaign=hiểu+lầm%2Cnét+nghĩa+ẩn%2Cthay+đổi+góc+nhìn%2CHiện+tượng+học%2C+khoa+học+nhận+thức%2C+vật+lý+luận%2Chiện+tượng+học&utm_content=⚡Hiểu+biết+sâu%2FNghĩ+về+việc+nghĩ%2FHọc+tập%2C+hiểu+biết%2FLàm+sao+để+tìm+được+thứ+ta+cần+khi+ta+không+biết+từ+khoá+chính+xác+của+nó.md&utm_term=)
 - [[Nghịch lý triển ngôn|Nghịch lý triển ngôn: Ý tưởng có trước hay sự triển khai ngôn ngữ có trước?]]
-- [[Làm sao để một người có thể tìm đến tài nguyên tốt nhất cho nhu cầu của mình một cách nhanh nhất|Làm sao để một người có thể tìm đến tài nguyên tốt nhất cho nhu cầu của họ một cách nhanh nhất?]] 
 - [[Sự chuyên gia đến từ việc nhìn ra mẫu hình|Làm sao để giỏi hơn: Sự chuyên gia (expertise) đến từ việc nhìn ra mẫu hình]]
 - [[Điều đã biết là đã biết được dùng để lên kế hoạch chính. Điều không biết mà đã biết được dùng để lên kế hoạch dự phòng. Điều đã biết là không biết thì cần nghiên cứu thêm]]
 

@@ -1,7 +1,9 @@
 ---
 share: true
 created: 2026-09-05T20:24
-updated: 2026-09-05T21:01
+updated: 2026-10-03T12:38
+aliases:
+  - local-first
 ---
 ![The past, present, and future of local-first - Martin Kleppmann (Local-First Conf) - YouTube](https://www.youtube.com/watch?v=NMq0vncHJvU)
 ![Adam Wiggins (Ink & Switch) - Local-First Software: Pragmatism vs Idealism - YouTube](https://www.youtube.com/watch?v=VeaVlAvAhck)
@@ -11,6 +13,6 @@ updated: 2026-09-05T21:01
 
 ```dataview
 LIST
-FROM "⚡Hiểu biết sâu/Công nghệ thông tin/Tự trị dữ liệu" 
+FROM "⚡Hiểu biết sâu/Công nghệ thông tin/Tự trị dữ liệu, local-first" 
 WHERE file.name != this.file.name
 ```

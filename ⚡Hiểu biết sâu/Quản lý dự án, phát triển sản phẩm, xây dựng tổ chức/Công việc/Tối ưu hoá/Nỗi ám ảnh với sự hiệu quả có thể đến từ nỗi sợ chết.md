@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2023-05-26T14:51
-updated: 2026-07-27T01:35
+updated: 2026-09-29T14:43
 ---
 Quyển sách _4000 tuần: quản lý thời gian cho kẻ tất tử_ bàn về chuyện càng say mê với những công cụ giúp tiết kiệm thời gian, chúng ta lại càng cảm thấy thiếu thời gian hơn. Ví dụ như chúng ta sáng tạo ra máy giặt, lò vi sóng, thang máy, v.v. là để tiết kiệm thời gian hơn. Thế nên, theo đúng logic, thì hẳn sống ở thời kỳ đồ đá sẽ khiến chúng ta phát điên vì stress, còn sống ở TP.HCM hay HN thì phải cực kì thảnh thơi nhàn hạ. Thế nhưng thực tế lại ngược lại: tất cả những thứ chúng ta tạo ra để tiết kiệm thời gian lại càng khiến ta cảm thấy mình thiếu thời gian hơn. Ta cảm thấy mất kiên nhẫn khi lò vi sóng mất tới hai phút để quay xong món ăn, hoặc khi website truy cập tải lâu hơn 250 mili giây. Nhưng nếu đó là nồi bánh chưng hay là thư tay thì chẳng bao giờ ta cảm thấy thế.
 
@@ -9,4 +9,4 @@ Nghịch lý này xảy ra là bởi vì ta muốn làm được nhiều thứ h
 
 Nguồn:: <iframe title="How to stop fighting against time. | Oliver Burkeman | TEDxUniversityofNicosia" src="https://www.youtube.com/embed/XtfCmhPr-J8?feature=oembed&amp;enablejsapi=1&amp;origin=https://xn--qucu-hr5aza.cc" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" style="max-width: 100%; max-height: 473px;" width="750" height="422" frameborder="0"></iframe>
 
-Bản dịch tiếng Việt của cuốn sách này đã được [Nhã Nam](https://nhanam.vn/bon-nghin-tuan-nha-nam) xuất chúng ta. Nếu chúng ta đặt mua từ bọn mình thì sẽ được giảm giá 15-20% giá gốc.
+Bản dịch tiếng Việt của cuốn sách này đã được [Nhã Nam](https://nhanam.vn/bon-nghin-tuan-nha-nam) xuất bản. Nếu bạn đặt mua từ bọn mình thì sẽ được giảm giá 15-20% giá gốc, giao tận nhà.

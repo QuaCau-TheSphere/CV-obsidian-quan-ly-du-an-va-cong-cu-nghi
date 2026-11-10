@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-09-02T15:57
-updated: 2026-09-03T15:08
+updated: 2026-11-06T13:43
 aliases:
   - mkdocs, lume, quartz
 ---
@@ -45,8 +45,9 @@ Nếu bạn muốn tìm hiểu thêm về môi trường thực thi Node và Den
 
 ## Xem thêm
 - [[WordPress giúp việc tạo web dễ dàng nhất, chứ không phải là thứ quản lý web hiệu quả nhất|Người dùng cá nhân hoặc dự án nhỏ có nên dùng WordPress hay không?]]
-- [[Các buổi đáp ứng nhu cầu học cách sử dụng công cụ và tư duy lập trình cho nhu cầu công việc]]
+- [[Các buổi thảo luận, định hướng, hỗ trợ giải pháp cho các nhu cầu công việc và công nghệ]]
 - [[Các vấn đề của plugin Digital Garden trong việc tạo trang web từ kho]]
+- [[Tạo web]]
 
 ## Nơi thảo luận
 ![](https://i.imgur.com/4fq665i.png)

@@ -1,10 +1,13 @@
 ---
 share: true
 created: 2023-06-09T11:16
-updated: 2026-07-16T00:58
+updated: 2026-09-28T18:21
 ---
-Giải pháp kỹ thuật:: [[Python]]
-
+```dataview
+LIST
+FROM "⚡Hiểu biết sâu/Bản thể luận, nhận thức luận, phương pháp luận/Phương pháp luận/Định tính/Xử lý ngôn ngữ tự nhiên (NLP)"
+WHERE file.name != this.file.name
+```
 Danh sách các repo trên GitHub có tag `nlp` và `vietnamese`
 - [undertheseanlp/underthesea](https://github.com/undertheseanlp/underthesea.git)
 - [vncorenlp/VnCoreNLP](https://github.com/vncorenlp/VnCoreNLP.git)

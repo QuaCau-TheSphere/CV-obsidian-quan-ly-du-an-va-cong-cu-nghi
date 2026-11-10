@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-08-08T20:56
-updated: 2026-09-10T13:16
+updated: 2026-09-23T13:05
 title: Làm sao để một người có thể tìm đến tài nguyên tốt nhất cho nhu cầu của mình một cách nhanh nhất?
 description: Một hệ thống để một người có thể tìm đến tài nguyên tốt nhất cho nhu cầu của họ một cách nhanh nhất là điều mà nền kinh tế tri thức đang hướng đến. Khi đạt được điều đó, nó có loại hết cò, thay thế các doanh nghiệp lớn, đưa mọi thứ về tay từng người và cộng đồng. Liệu rằng các hệ thống thông tin hay bản đồ cộng đồng mà rất nhiều bên đã cố gắng triển khai đã có phải là giải pháp hiệu quả chưa?
 aliases:
@@ -24,7 +24,7 @@ Làm sao để một người có thể tìm đến tài nguyên tốt nhất ch
 
 Có hai loại không biết: biết là mình không biết, và không biết là mình không biết. Và thường chúng hòa trộn vào nhau. (Nếu là điều mình không biết là không biết thì có lẽ câu hỏi này sẽ trở thành [[Làm sao để tìm được thứ cần tìm khi không biết từ khóa chính xác của nó|Làm sao để tìm được thứ cần tìm khi không biết từ khóa chính xác của nó?]])
 
-Một hệ thống để một người có thể tìm đến tài nguyên tốt nhất cho nhu cầu của họ một cách nhanh nhất là điều mà [[Nền kinh tế tri thức.canvas|nền kinh tế tri thức]] đang hướng đến. Khi đạt được điều đó, nó có loại hết cò, thay thế các doanh nghiệp lớn, đưa mọi thứ về tay từng người và cộng đồng. Liệu rằng các [[hệ thống thông tin]] hay bản đồ cộng đồng mà rất nhiều bên đã cố gắng triển khai đã có phải là giải pháp hiệu quả chưa?
+Một hệ thống để một người có thể tìm đến tài nguyên tốt nhất cho nhu cầu của họ một cách nhanh nhất là điều mà [[Nền kinh tế tri thức.canvas|nền kinh tế tri thức]] đang hướng đến. Khi đạt được điều đó, nó có loại hết cò, thay thế các doanh nghiệp lớn, đưa mọi thứ về tay từng người và cộng đồng. Liệu rằng các [[⚡Hiểu biết sâu/Ξ Khái niệm/Hệ thống thông tin]] hay bản đồ cộng đồng mà rất nhiều bên đã cố gắng triển khai đã có phải là giải pháp hiệu quả chưa?
 
 ## Các kỹ thuật, phương thức để giúp một người tiếp cận được tài nguyên tốt nhất cho nhu cầu của họ
 ```dataview
@@ -45,7 +45,7 @@ Câu hỏi:
 - Có dễ dàng làm với số lượng lớn không?
 - Tốt nhất ở đây là tốt nhất về mặt lý thuyết hay là về sự khả thi?
 - Không phải lúc nào con người cũng dùng thứ tốt nhất. Nếu có cái không tốt bằng nhưng dễ hiểu hơn thì họ sẽ dùng (VD: [[Excel là người bạn tuổi thơ tuyệt vời, nhưng là kẻ thù của tuổi dậy thì|Excel]], [[WordPress giúp việc tạo web dễ dàng nhất, chứ không phải là thứ quản lý web hiệu quả nhất|WordPress]] đều là những thứ tuyệt vời ban đầu, tệ về sau) 
-[[Trí nhớ tình tiết và thủ tục thường để não nhớ. Trí nhớ ngữ nghĩa và tương lai thường để cho não ngoài]]
+[[Trí nhớ tình tiết và thủ tục thường để não nhớ. Trí nhớ ngữ nghĩa và tương lai thường để cho bộ nhớ ngoài]]
 
 ## Điều gì khiến cho sản phẩm của mình không bị lạc hậu?
 Phong: Vấn đề lạc hậu khó tránh, nhưng em không nghĩ làm việc với lịch sử là một việc sẽ có ngày lạc hậu, nếu có thì cùng lắm là cách mình làm chứ không hẳn là thứ mình tạo ra, tất nhiên trong quá trình đó em cũng cố nghĩ giải pháp tốt hơn. Em nghĩ vậy là bởi dù ở tương lai mọi thứ càng tân tiến hiện đại nhưng chừng nào họ còn chưa thể quay ngược về quá khứ, thì quan điểm trong quá khứ vẫn là thứ có giá trị hơn bởi nó có thể lưu giữ những context mà theo thời gian đã có thể mất đi và không có cách nào truy lại được chính xác
@@ -61,7 +61,7 @@ Làm sao để các chương trình ghi chú có cả instruction, mental model,
 ## Nơi thảo luận
 ![](https://i.imgur.com/pvuBJff.png)
 
-Lĩnh vực:: [[Hệ thống thông tin]], [[Xây dựng mạng lưới, hệ sinh thái]]
+Lĩnh vực:: [[⚡Hiểu biết sâu/Ξ Khái niệm/Hệ thống thông tin]], [[Xây dựng mạng lưới, hệ sinh thái]]
 Nhu cầu công nghệ:: [[Tài liệu động]]
 Khái niệm:: [[Sự không biết]]
 [[Cứt bò cứt ngựa trong thời đại dữ liệu]]

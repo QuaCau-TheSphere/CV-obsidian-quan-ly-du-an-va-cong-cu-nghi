@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2023-09-05T16:17
-updated: 2026-06-21T09:21
+updated: 2026-09-21T22:44
 ---
 ## Kết quả đầu ra
 - Biết được người ta nói cái gì khi google 
@@ -25,4 +25,4 @@ updated: 2026-06-21T09:21
 - **IDE:** VS Code
 - **Web builder:** Lume (TypeScript)
 
-[[Các buổi đáp ứng nhu cầu học cách sử dụng công cụ và tư duy lập trình cho nhu cầu công việc]]{ .md-button .md-button--primary }
+[[Các buổi thảo luận, định hướng, hỗ trợ giải pháp cho các nhu cầu công việc và công nghệ]]{ .md-button .md-button--primary }

@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2023-07-13T19:21
-updated: 2026-07-04T11:46
+updated: 2026-09-21T22:53
 ---
 Bạn không muốn lệ thuộc.
 
@@ -54,4 +54,7 @@ function hàm(biến1, biến2) {
 }
 ```
 
-[[Các buổi đáp ứng nhu cầu học cách sử dụng công cụ và tư duy lập trình cho nhu cầu công việc]]
+[[Các buổi thảo luận, định hướng, hỗ trợ giải pháp cho các nhu cầu công việc và công nghệ]]
+
+
+[Video chương trình học CNTT](https://phamvana.wordpress.com/2024/04/09/dam-me-cong-nghe-thong-tin/)

@@ -1,7 +1,10 @@
 ---
 share: true
 created: 2023-09-05T16:17
-updated: 2026-08-14T21:03
+updated: 2026-10-02T14:55
+aliases:
+  - Tài liệu đặc tả yêu cầu
+  - Bản mô tả
 ---
 Tuy [[Hình ảnh một phần mềm được xây dựng thuần tuý từ lý thuyết là một ảo tưởng]], nhưng [[Việc giả bộ là phần mềm được xây dựng bằng lý tính là có ích]]
 [[Cấu trúc kỹ thuật của sản phẩm phản ánh giới hạn xã hội của tổ chức tạo ra nó|Định luật Conway: "Cấu trúc kỹ thuật của sản phẩm phản ánh giới hạn xã hội của tổ chức tạo ra nó"]]

@@ -1,9 +1,13 @@
 ---
 share: true
 created: 2025-05-26T19:55
+updated: 2026-10-19T14:26
 description: Ngoài việc viết ra thì còn có thể làm được những gì?
-updated: 2026-07-27T17:54
+aliases:
+  - Ảnh minh họa
 ---
+Việc [[Làm thông điệp trở nên hấp dẫn và trải nghiệm được]] là một phần của [[Minh họa, thị giác hóa thông tin]]. Nó có lẽ là một hình thức tạo ra [[Môi trường nghĩ, nhận thức tăng cường]].
+
 Ngoài việc viết ra thì còn có thể làm được những gì? 
 - [[Minh hoạ dữ liệu không nhất thiết phải chính xác, mà chỉ cần đủ để đặt câu hỏi]]
 - [[Trực giác là cách nhận thức không dựa trên khái niệm]]. [[Trực giác là việc đi tới kết luận mà không thông qua suy luận]]. [[Trực giác là việc nhìn ra mẫu hình không hơn không kém]]
@@ -23,7 +27,7 @@ Kể cả khi là viết chữ thì quan trọng vẫn là tình tiết hoặc �
 	- Ảnh quảng cáo, tuyên truyền có mặt người kế bên để tạo cảm xúc
 	- Ảnh trong phim
 	- Meme
-	- [Nhiếp ảnh ý niệm](https://vi.wikipedia.org/wiki/Nhi%E1%BA%BFp_%E1%BA%A3nh_%C3%BD_ni%E1%BB%87m): [World Press Photo](https://www.worldpressphoto.org/)
+	- [Nhiếp ảnh ý niệm](https://vi.wikipedia.org/wiki/Nhi%E1%BA%BFp_%E1%BA%A3nh_%C3%BD_ni%E1%BB%87m): [World Press Photo](https://www.worldpressphoto.org/), [Title Unavailable \| Site Unreachable](https://www.fubiz.net)
 	- Các trường phái hội họa: [Saatchi Art](https://www.saatchiart.com/), [Avant Arte](https://avantarte.com/), [nghệ thuật tạo sinh](https://avantarte.com/insights/guides/what-is-generative-art), [The Last Museum](https://lastmuseum.com/)
 	- Graphic design
 - [[Truyện tranh kiến thức]], [comics journalism](https://en.wikipedia.org/wiki/Comics_journalism)
@@ -39,7 +43,7 @@ Kể cả khi là viết chữ thì quan trọng vẫn là tình tiết hoặc �
 - [[Tài liệu động]]
 - [[Game, truyện tương tác]]
 - [[Explorable explanation thiên về toán, còn data journalism thiên về thống kê dữ liệu\|Explorable explanation, data journalism]]
-- [[⚡Hiểu biết sâu/Ξ Khái niệm/Nhân văn số]]
+- [[Nhân văn số]]
 
 [OMNI-Mapping](https://omnimapping.org/)
 

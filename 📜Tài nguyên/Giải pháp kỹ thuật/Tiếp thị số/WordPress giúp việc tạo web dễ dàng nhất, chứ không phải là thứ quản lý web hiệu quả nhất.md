@@ -2,7 +2,7 @@
 share: true
 blog: done
 created: 2024-02-27T15:45
-updated: 2026-09-03T13:31
+updated: 2026-09-21T22:44
 description: WordPress giúp việc tạo web dễ dàng nhất, chứ không phải là thứ tạo web hiệu quả nhất
 aliases:
   - Người dùng cá nhân hoặc dự án nhỏ có nên dùng WordPress hay không?
@@ -63,7 +63,7 @@ WordPress ra đời năm 2003. 21 năm đã trôi qua, và công nghệ web cũn
 Điều mình muốn nhấn mạnh, với tư cách là một người đã có một lượng trải nghiệm không tí trong lĩnh vực lập trình web, là WordPress sẽ làm những bước đi tiếp theo của bạn kém thoải mái hơn nhiều. Tương tự việc [[các ERP được dựng sẵn không đủ khả năng đáp ứng những luồng làm việc và suy nghĩ đặc thù]], [[Việc lập trình ít trực giác hơn nhưng lại có nhiều đánh đổi hơn các ngành khác|có rất nhiều đánh đổi trong cái ngành công nghệ thông tin này]]. Hãy chọn loại đánh đổi nào đem lại hiệu quả nhất cho bạn.
 
 ## Xem thêm
-- [[Các buổi đáp ứng nhu cầu học cách sử dụng công cụ và tư duy lập trình cho nhu cầu công việc]]
+- [[Các buổi thảo luận, định hướng, hỗ trợ giải pháp cho các nhu cầu công việc và công nghệ]]
 - [[Mô tả dự án|Phá vỡ silo thông tin, nắm bắt nhu cầu các bên và sử dụng các nguồn tài nguyên cộng đồng hiệu quả]]
 - [[Tạo website từ kho ghi chú của bạn]]
 

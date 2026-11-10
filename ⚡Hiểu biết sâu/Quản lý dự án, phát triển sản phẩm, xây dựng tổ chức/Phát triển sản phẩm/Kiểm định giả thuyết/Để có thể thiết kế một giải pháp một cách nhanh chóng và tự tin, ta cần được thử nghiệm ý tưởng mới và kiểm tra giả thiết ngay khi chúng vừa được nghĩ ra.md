@@ -1,10 +1,11 @@
 ---
 share: true
 created: 2023-10-22T21:45
-updated: 2026-08-20T14:11
+updated: 2026-09-28T22:18
 aliases:
   - Nếu có thể được thử nghiệm ý tưởng mới và kiểm tra giả thiết ngay khi chúng vừa được nghĩ ra, việc thiết kế một giải pháp sẽ trở nên nhanh chóng và tự tin
 ---
+Khái niệm:: [[⚡Hiểu biết sâu/Ξ Khái niệm/Nhận thức/Ý tưởng|Ý tưởng]]
 Nguồn:: [[Bret Victor]], [Up and Down the Ladder of Abstraction](http://worrydream.com/LadderOfAbstraction/)
 
 [[Người dùng bấm bao nhiêu lần cũng được, miễn là tự tin mình đang đi đúng hướng]]

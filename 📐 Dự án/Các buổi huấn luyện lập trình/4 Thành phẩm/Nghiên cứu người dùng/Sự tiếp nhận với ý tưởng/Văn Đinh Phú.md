@@ -1,6 +1,6 @@
 ---
 created: 2023-09-05T16:17
-updated: 2026-01-14T13:11
+updated: 2026-09-21T22:44
 ---
 ổn hơn underthesea hầu như là miss tùm lum, cấu trúc hơi là lạ. 2 năm gần đây thì ko dùng,
 crawl thông tin tuyển dụng 
@@ -71,7 +71,7 @@ tutor: python cơ bản và python cho DA
 Không khởi xướng thì nghĩ mình ko đủ khả năng định hướng, thấy cái nhỏ nào giúp được thì có thể giúp
 
 
-# Tiếp nhận của họ khi đọc [[Các buổi đáp ứng nhu cầu học cách sử dụng công cụ và tư duy lập trình cho nhu cầu công việc]]
+# Tiếp nhận của họ khi đọc [[Các buổi thảo luận, định hướng, hỗ trợ giải pháp cho các nhu cầu công việc và công nghệ]]
 - Họ đã biết tới bài này thế nào?
 - Điều gì khiến họ quyết định bấm vào đọc?
 - Họ thấy tiêu đề thế nào?

@@ -1,11 +1,11 @@
 ---
 share: true
 created: 2023-09-05T16:17
-updated: 2026-07-26T23:23
+updated: 2026-09-29T14:47
 aliases:
   - Những dự án phụ thường là ý tưởng tốt cho startup. Những ý tưởng chỉ để có một startup lại thường không tốt
 ---
-Khái niệm:: 
+Khái niệm:: [[Ý tưởng]]
 
 Nguồn:: [[Y Combinator]], ![Lecture 3 - Before the Startup (Paul Graham) - YouTube](https://www.youtube.com/watch?v=ii1jcLg-eIQ)
 [[Những công cụ nghĩ tốt đa phần là sản phẩm phụ của những nỗ lực giải quyết những vấn đề nghiêm túc]]

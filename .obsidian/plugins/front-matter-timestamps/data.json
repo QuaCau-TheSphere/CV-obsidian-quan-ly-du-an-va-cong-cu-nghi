@@ -6,6 +6,7 @@
   "dateFormat": "yyyy-MM-DDTHH:mm",
   "allowNonEmptyNewFile": false,
   "delayAddingTimestamps": 1000,
+  "delayModifiedUpdate": 1000,
   "excludedFolders": [
     "Ξ Thiết lập"
   ],

@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2023-05-30T14:31
-updated: 2026-06-27T16:59
+updated: 2026-10-02T15:43
 aliases:
   - Ưu tiên
 ---
@@ -110,7 +110,7 @@ I find that when someone's taking time to do something right in the present, the
 [[Những thứ không quan trọng có thể tự xử lý lẫn nhau]]
 [[Điều đã biết là đã biết được dùng để lên kế hoạch chính. Điều không biết mà đã biết được dùng để lên kế hoạch dự phòng. Điều đã biết là không biết thì cần nghiên cứu thêm]]
 [[Việc nghĩ ra ý tưởng tốt hơn làm ta muốn theo đuổi nó hơn là làm tiếp thứ hiện tại]]
-[[Loạn chủ đề khi chat]]
+[[Các lý do dẫn đến loạn chủ đề khi chat]]
 
 - Việc trò chuyện luôn làm nảy sinh những chủ đề mới, dù có muốn điều đó xảy ra hay ko
 - [[Muốn thấy điều không biết là mình không biết thì cần phải ở trạng thái khám phá]]

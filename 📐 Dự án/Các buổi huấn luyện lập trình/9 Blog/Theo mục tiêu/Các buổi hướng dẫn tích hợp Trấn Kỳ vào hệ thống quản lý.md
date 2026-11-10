@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2023-09-05T16:17
-updated: 2026-06-21T09:21
+updated: 2026-09-21T22:44
 description: Nhập dữ liệu và tạo bảng phân loại ngay trên hệ thống bạn đang dùng
 aliases:
   - Tích hợp Trấn Kỳ vào hệ thống của bạn
@@ -115,7 +115,7 @@ Sau khi xem xét các đăng ký, Quả Cầu sẽ lựa chọn để trao đổ
 
 Đọc thêm các bài sau đây để hiểu hơn về ý tưởng này:
 - [[Mô hình kinh doanh của các buổi đáp ứng nhu cầu học cách sử dụng công cụ và tư duy lập trình|Khi nào thì chiến lược định giá "trả tuỳ tâm" đạt được sự bền vững?]]
-- [[Các buổi đáp ứng nhu cầu học cách sử dụng công cụ và tư duy lập trình cho nhu cầu công việc]]
+- [[Các buổi thảo luận, định hướng, hỗ trợ giải pháp cho các nhu cầu công việc và công nghệ]]
 - [[Lý do viết Trấn Kỳ]]
 
 Thông tin liên hệ:

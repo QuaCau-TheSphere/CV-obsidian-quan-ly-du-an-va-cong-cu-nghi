@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2025-12-31T11:01
-updated: 2026-06-21T20:13
+updated: 2026-09-21T22:44
 ---
 # Khi nào thì Google Sheet hoặc Notion không phù hợp để dùng?
 Theo dõi protocol quan trọng
@@ -16,7 +16,7 @@ Bản chất của việc xây dựng danh bạ là gì? Là [[Phân loại|phâ
 [[Thời gian để ta thấy không bị ngắt mạch là 100 ms]]
 
 [[Việc lưu dữ liệu ở các công cụ khác nhau tạo thành các silo thông tin]]
-Khi nói tới việc xây dựng một [[hệ thống thông tin]] cho một tổ chức, chẳng hạn như việc xây dựng danh bạ để [[Quản lý các mối quan hệ]] , thường 
+Khi nói tới việc xây dựng một [[⚡Hiểu biết sâu/Ξ Khái niệm/Hệ thống thông tin]] cho một tổ chức, chẳng hạn như việc xây dựng danh bạ để [[Quản lý các mối quan hệ]] , thường 
 [[Excel là loài gián trong ngành phần mềm]]
 [[Sản phẩm no code đem đến sự phản hồi tức thời]]
 [[Ưu tiên giao thức hơn nền tảng]]
@@ -45,7 +45,7 @@ Thông thường với mục tiêu quản lý thì tới đây là ổn rồi. N
 | Người dùng có thể lọc                                                            | <span style="color:green">Có</span>                                                                | Phải cài đặt thêm                                     |
 | Chi phí                                                                          | Phải mua tên miền và host                                                                          | <span style="color:green">Chỉ cần mua tên miền</span> |
 | Tốc độ tải                                                                       | Trang hơi phức tạp là dễ bị chậm                                                                   | <span style="color:green">Luôn nhanh</span>           |
-| Đáp ứng [[thiết kế bao trùm]]                                                    | Không                                                                                              | <span style="color:green">Tốt</span>                  |
+| Đáp ứng [[Thiết kế hòa nhập]]                                                    | Không                                                                                              | <span style="color:green">Tốt</span>                  |
 | Sử dụng thiết kế riêng                                                           | Không                                                                                              | <span style="color:green">Có</span>                   |
 | Người dùng có thể tự triển khai trên máy của họ với ít rào cản về kiến thức nhất | Không                                                                                              | <span style="color:green">Có</span>                   |
 
@@ -75,5 +75,5 @@ Nhưng vấn đề là bạn khó mà chuyển đổi từ SaaS sang giải phá
 - [[Mô tả dự án|Từ việc phá vỡ silo thông tin và sử dụng hiệu quả các nguồn lực cộng đồng, đến hệ thống quản lý niềm tin và nền kinh tế không dùng tiền: vai trò của các phần mềm ghi chú động lưu dữ liệu tại máy người dùng và ở định dạng đơn giản]] 
 - [[WordPress giúp việc tạo web dễ dàng nhất, chứ không phải là thứ quản lý web hiệu quả nhất]]
 - [[Văn bản thuần là dạng tổ chức dữ liệu đơn giản nhất]]
-- [[Các buổi đáp ứng nhu cầu học cách sử dụng công cụ và tư duy lập trình cho nhu cầu công việc]]
+- [[Các buổi thảo luận, định hướng, hỗ trợ giải pháp cho các nhu cầu công việc và công nghệ]]
 [[Notion]]

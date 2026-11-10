@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2025-05-23T19:46
-updated: 2026-09-05T20:06
+updated: 2026-09-28T21:16
 title: "Từ việc phá vỡ silo thông tin và sử dụng hiệu quả các nguồn lực cộng đồng, đến hệ thống quản lý niềm tin và nền kinh tế không dùng tiền: vai trò của các phần mềm ghi chú động lưu dữ liệu tại máy người dùng và ở định dạng đơn giản"
 description: Chỉ khi nào nhu cầu của các bên liên quan hiện ra ngay trong kho dữ liệu của nhóm mà không cần phải hỏi họ hay thậm chí là nhập liệu, thì lúc đó chúng ta mới có thể bắt đầu nói về một hệ sinh thái mà những thành viên mới – vốn rất thiếu nhân lực – vẫn có thể hưởng lợi.
 aliases:
@@ -65,7 +65,7 @@ Nhưng anh biết cái này chỉ có gặp nhau thì mới có đầu óc để
 - [[Để có thể thiết kế một giải pháp một cách nhanh chóng và tự tin, ta cần được thử nghiệm ý tưởng mới và kiểm tra giả thiết ngay khi chúng vừa được nghĩ ra|Thử nghiệm ý tưởng mới và kiểm tra giả thiết ngay khi chúng vừa được nghĩ ra ]]
 
 Điều này đòi hỏi các chương trình quản lý dự án có những khả năng sau:
-- Trở thành một [[Giàn giáo nhận thức cần phải tuỳ biến với quá trình hiểu biết của người dùng|giàn giáo nhận thức tùy biến với hiểu biết của người dùng]], [[Công cụ nghĩ giúp ta có thể nghĩ tới những suy nghĩ khó nghĩ và bất khả nghĩ|giúp bạn nghĩ ra được những điều bình thường khó để ý tới, hoặc thậm chí là bất khả nghĩ]]. Ví dụ như:
+- Trở thành một [[Giàn giáo nhận thức cần phải tuỳ biến với quá trình hiểu biết của người dùng|giàn giáo nhận thức tùy biến với hiểu biết của người dùng]], [[Công cụ nghĩ giúp ta có thể nghĩ tới những suy nghĩ khó nghĩ hoặc bất khả nghĩ|giúp bạn nghĩ ra được những điều bình thường khó để ý tới, hoặc thậm chí là bất khả nghĩ]]. Ví dụ như:
 	- [[Đồ thị mạng lưới giúp thấy được bức tranh tổng thể|cho bạn thấy được mạng lưới tổng thể trông như thế nào]],
 	- Hiện được dữ liệu của các tổ chức khác ngay trong lúc lên kế hoạch mà không làm ngắt dòng suy nghĩ tới việc đang làm
 	- [[Một văn bản không nên chỉ là thứ để truyền đạt thông tin hay hiểu biết một chiều và thụ động, mà còn nên trở thành một sân chơi cho người đọc khám phá|tạo một sân chơi cho người đọc khám phá thay vì chỉ là các văn bản truyền đạt thông tin một chiều và thụ động]]
@@ -103,7 +103,7 @@ Chương trình này sẽ có 3 giai đoạn:
 
 | Giai đoạn | Mục tiêu                                                                                                                                                                                                                  | Sản phẩm                                                                                        |
 | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| 1         | Phổ cập việc xây dựng các [[Việc đổi mới sáng tạo bắt đầu bằng việc mỗi người có thể tự mình điều khiển được máy tính, chứ không phải có thêm một sản phẩm no code hay AI nữa\|phần mềm cá nhân]], [[Tài liệu động]] và [[khu vườn số]] | [[Các buổi đáp ứng nhu cầu học cách sử dụng công cụ và tư duy lập trình cho nhu cầu công việc]] |
+| 1         | Phổ cập việc xây dựng các [[Việc đổi mới sáng tạo bắt đầu bằng việc mỗi người có thể tự mình điều khiển được máy tính, chứ không phải có thêm một sản phẩm no code hay AI nữa\|phần mềm cá nhân]], [[Tài liệu động]] và [[khu vườn số]] | [[Các buổi thảo luận, định hướng, hỗ trợ giải pháp cho các nhu cầu công việc và công nghệ]] |
 | 2         | Liên thông dữ liệu giữa các nhóm dự án                                                                                                                                                                                    | [[Làm sao để một người có thể tìm đến tài nguyên tốt nhất cho nhu cầu của mình một cách nhanh nhất\|Hệ thống tri thức cộng đồng]]                           |
 | 3         | Xây dựng nền kinh tế không dùng tiền                                                                                                                                                                                      | Mạng kết nối nhu cầu                                                                            |
 

@@ -1,9 +1,9 @@
 ---
 share: true
 created: 2023-05-26T14:51
-updated: 2026-05-31T21:36
+updated: 2026-09-29T14:51
 ---
-Khái niệm:: [[Insight]], [[⚡Hiểu biết sâu/Ξ Khái niệm/Nhận thức/Ý tưởng|Ý tưởng]]
+Khái niệm:: [[Ý tưởng]], [[Insight]]
 
 [[Ý tưởng với hiểu biết sâu đều là giả thiết]]
 [[Insight sẽ thường ra ngay lúc phỏng vấn]] [[Insight through making]]

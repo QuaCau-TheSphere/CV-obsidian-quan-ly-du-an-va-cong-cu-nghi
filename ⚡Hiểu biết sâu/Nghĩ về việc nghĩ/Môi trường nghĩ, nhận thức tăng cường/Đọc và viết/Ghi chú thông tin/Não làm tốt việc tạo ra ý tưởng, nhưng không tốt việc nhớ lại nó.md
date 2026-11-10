@@ -1,9 +1,9 @@
 ---
 share: true
 created: 2026-07-03T21:43
-updated: 2026-09-02T16:02
+updated: 2026-09-29T14:47
 ---
-Khái niệm:: [[⚡Hiểu biết sâu/Ξ Khái niệm/Nhận thức/Ý tưởng|Ý tưởng]], [[Trí nhớ, ký ức]]
+Khái niệm:: [[Ý tưởng]], [[Trí nhớ, ký ức]]
 Nguồn:: ![Obsidian for Writers - YouTube](https://www.youtube.com/watch?v=BTuGvfQGOrY)
 [[Ý tưởng nếu không ghi lại ngay sẽ quên rất nhanh]]
 [[Ký ức của chúng ta chủ yếu là những mẩu 3 giây. Hầu như tất cả các mẩu này biến mất không chút dấu vết]]

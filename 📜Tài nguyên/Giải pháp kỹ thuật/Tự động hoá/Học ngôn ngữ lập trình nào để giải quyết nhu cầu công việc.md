@@ -2,7 +2,7 @@
 share: true
 blog: working
 created: 2026-07-22T20:41
-updated: 2026-09-05T21:20
+updated: 2026-10-14T15:00
 title: Học ngôn ngữ lập trình nào để giải quyết nhu cầu công việc?
 aliases:
   - gleam
@@ -51,7 +51,7 @@ Danh sách các ngôn ngữ bậc cao bạn thường nghe tới:
 
 Trong hiểu biết của tôi, Gleam là có tiềm năng nhất. Không như JavaScript hay Python là những ngôn ngữ ra đời cách đây 30 năm, và đủ mới để có thể học tập được những cái hay từ các ngôn ngữ khác.
 
-
-
-
 ![Gleam and the value of small \| Ubuntu Summit 26.04 - YouTube](https://www.youtube.com/watch?v=E6_JqYMeNqs)
+[[Làm website]]
+
+Python ban đầu em thấy thích vì nó nhìn gọn gàng, nhưng sau dùng JS thấy thêm mấy cái ngoặc cũng ko rối lắm, mà nếu làm web thì đằng nào cũng phải đụng tới nó. Nếu dùng nó làm backend luôn thì mình ko phải học nhiều ngôn ngữ. Với Deno thì nó còn có deno deploy đẩy thẳng lên web luôn, ko phải học thêm cả sql :D

@@ -70,4 +70,4 @@ $$= a_0 - a_{a_1} + b_0 - c_1 + y $$
 Nếu $a_i$, $a_{a_i}$ và $y$ không đổi thì ta có $b_{i+1} = b_i - c_{i+1} + const$. Nếu $c_i$ luôn tăng thì chắc là $b_i$ sẽ tiến tới $0$.
 
 Nguồn:: [[Tự ngẫm nghĩ, trải nghiệm]]
-Khái niệm:: [[Sự không biết]], [[Thời gian, lịch]], [[Dự đoán]], [[Kiến thức]]
+Khái niệm:: [[Sự không biết]], [[Thời gian, lịch]], [[Dự đoán]], [[Kiến thức, tri thức]]

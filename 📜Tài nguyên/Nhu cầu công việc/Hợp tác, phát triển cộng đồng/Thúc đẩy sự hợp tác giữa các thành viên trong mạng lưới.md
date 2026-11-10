@@ -1,9 +1,9 @@
 ---
 share: true
 created: 2023-09-05T16:17
-updated: 2026-08-14T21:06
+updated: 2026-10-02T15:41
 ---
-Nhu cầu công việc:: [[Nắm bắt hoạt động của nhau]], [[Quản lý đối tác, các bên liên quan]], [[Xây dựng mạng lưới, hệ sinh thái]], [[Quản lý việc chat]]
+Nhu cầu công việc:: [[Nắm bắt hoạt động của nhau]], [[Quản lý đối tác, các bên liên quan]], [[Xây dựng mạng lưới, hệ sinh thái]], [[Trích xuất và lọc thông tin từ các nền tảng nhắn tin]]
 
 ## 3 cấp độ
 | Cấp độ | Giúp mọi người hiểu về nhau hơn | Hệ thống hóa các nhu cầu, tài nguyên | Đảm bảo sự tự trị dữ liệu các thành viên | Hoạt động                     |

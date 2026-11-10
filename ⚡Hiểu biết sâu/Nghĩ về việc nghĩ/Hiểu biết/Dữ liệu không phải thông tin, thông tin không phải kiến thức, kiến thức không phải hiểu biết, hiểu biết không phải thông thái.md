@@ -1,9 +1,9 @@
 ---
 share: true
 created: 2023-10-22T21:45
-updated: 2026-06-01T19:37
+updated: 2026-09-21T13:07
 ---
-Khái niệm:: [[Kiến thức]], [[Dữ liệu]]
+Khái niệm:: [[Kiến thức, tri thức]], [[Dữ liệu]]
 > Data is not information, information is not knowledge, knowledge is not understanding, understanding is not wisdom.
 — Clifford Stoll
 
@@ -15,3 +15,5 @@ Khái niệm:: [[Kiến thức]], [[Dữ liệu]]
 — Brian O'Driscoll
 
 [[Knowledge forms when we accumulate, mix, connect and visualize information]]
+
+[DIKW pyramid - Wikipedia](https://en.wikipedia.org/wiki/DIKW_pyramid)

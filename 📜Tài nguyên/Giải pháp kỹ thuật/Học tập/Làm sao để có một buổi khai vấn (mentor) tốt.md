@@ -2,7 +2,7 @@
 share: true
 blog: working
 created: 2026-07-01T12:07
-updated: 2026-09-03T21:58
+updated: 2026-09-21T22:44
 title: Làm sao để có một buổi khai vấn (mentor) tốt?
 description: Làm sao để biết được điều mình cần biết mà không biết?
 ---
@@ -96,7 +96,7 @@ sort ưu-điểm desc
 sort hạn-chế desc
 ```
 
-Dự án:: [[Các buổi đáp ứng nhu cầu học cách sử dụng công cụ và tư duy lập trình cho nhu cầu công việc]]
+Dự án:: [[Các buổi thảo luận, định hướng, hỗ trợ giải pháp cho các nhu cầu công việc và công nghệ]]
 
 ### Tôi không biết phải tìm các nguồn lực hỗ trợ ở đâu
 [[Xây dựng kho tài nguyên cộng đồng]]

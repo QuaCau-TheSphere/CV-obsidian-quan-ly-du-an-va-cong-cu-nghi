@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2023-09-05T16:17
-updated: 2026-07-03T22:17
+updated: 2026-10-07T20:20
 ---
 Khái niệm:: [[Công cụ, công nghệ]]
 Khi dùng búa để đập đinh, ta nghĩ là chỉ có đinh và gỗ bị biến dạng, chứ ta không nghĩ rằng búa có thể thay đổi bản thân ta. Nếu như búa đập vào tay thì ta chỉ nghĩ đó là tai nạn, chứ không trông đợi sự thay đổi đó. Trong khi đó, khi nói chuyện với con người, ta có nghĩ rằng sự nói chuyện đó sẽ thay đổi con người ta. 
@@ -13,3 +13,4 @@ Nguồn:: ![Moral Machines: Social Values, Technology, and Critical Constructivi
 [[Công cụ không chỉ là cách để đạt mục tiêu nhanh hơn, mà còn thay đổi tư duy của chúng ta]]
 [[Ý tưởng logo là cục đá đang được đẽo gọt, hàm ý ❝You shape your tools, and they shape you❞]]
 [[Mọi công nghệ đều bắt đầu từ sự phản tư của con người]]
+[[Não con người thay đổi rất chậm]]

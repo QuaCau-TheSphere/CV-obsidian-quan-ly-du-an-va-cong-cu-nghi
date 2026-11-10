@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2023-09-05T16:17
-updated: 2026-01-14T13:11
+updated: 2026-09-21T22:44
 aliases:
   - Cào dữ liệu web vào Google Calendar
 description: Các buổi hướng dẫn cào dữ liệu web vào Google Calendar
@@ -40,7 +40,7 @@ Sau khi xem xét các đăng ký, Quả Cầu sẽ lựa chọn để trao đổ
 
 Đọc thêm các bài sau đây để hiểu hơn về ý tưởng này:
 - [[Mô hình kinh doanh của các buổi đáp ứng nhu cầu học cách sử dụng công cụ và tư duy lập trình|Khi nào thì chiến lược định giá "trả tuỳ tâm" đạt được sự bền vững?]]
- - [[Các buổi đáp ứng nhu cầu học cách sử dụng công cụ và tư duy lập trình cho nhu cầu công việc]]
+ - [[Các buổi thảo luận, định hướng, hỗ trợ giải pháp cho các nhu cầu công việc và công nghệ]]
  - [[Lý do viết Trấn Kỳ|Tại sao các phần mềm nocode hay ChatGPT vẫn không đủ để thay thế lập trình trong việc quản trị?]]
 
 Thông tin liên hệ:

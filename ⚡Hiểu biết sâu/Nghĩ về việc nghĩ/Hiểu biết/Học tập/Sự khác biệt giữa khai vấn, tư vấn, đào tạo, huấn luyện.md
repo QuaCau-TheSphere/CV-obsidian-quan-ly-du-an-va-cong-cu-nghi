@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-07-01T12:03
-updated: 2026-07-19T23:49
+updated: 2026-09-21T22:44
 description: Khai vấn (mentor) là để giúp hiểu rõ nhu cầu bản thân. Tư vấn (consult) là đưa ý kiến của mình. Đào tạo (teach, train) là để lấy kiến thức, quy trình, thành thạo kỹ năng. Huấn luyện (coach) là để ra sản phẩm
 aliases:
   - Khai vấn (mentor) là để giúp hiểu rõ nhu cầu bản thân
@@ -27,7 +27,7 @@ Muốn biết thì phải hỏi. Tuy nhiên, [[Có những câu hỏi ta rất m
 | Giúp thành thạo kỹ năng để tự tạo ra được sản phẩm cụ thể        | ✔                  | ❌       | ❌      | ✔          | ✔                          |                            |       |        |
 
 Nguồn:: [[Tự ngẫm nghĩ, trải nghiệm]]
-Dự án:: [[Các buổi đáp ứng nhu cầu học cách sử dụng công cụ và tư duy lập trình cho nhu cầu công việc]]
+Dự án:: [[Các buổi thảo luận, định hướng, hỗ trợ giải pháp cho các nhu cầu công việc và công nghệ]]
 [[Làm sao để một người có thể tìm đến tài nguyên tốt nhất cho nhu cầu của mình một cách nhanh nhất|Làm sao để một người có thể tìm đến tài nguyên tốt nhất cho nhu cầu của mình một cách nhanh nhất?]]
 [[Nguyễn Cảnh Bình]]
 [[Làm sao để có một buổi khai vấn (mentor) tốt|Làm sao để có một buổi khai vấn (mentor) tốt?]]

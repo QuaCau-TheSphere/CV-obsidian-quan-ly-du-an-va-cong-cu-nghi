@@ -1,14 +1,14 @@
 ---
 share: true
 created: 2026-07-08T23:56
-updated: 2026-07-08T23:58
+updated: 2026-10-14T14:50
 ---
-Tiêu đề của bài viết [[Các buổi đáp ứng nhu cầu học cách sử dụng công cụ và tư duy lập trình cho nhu cầu công việc]] gồm có 3 phần:
+Tiêu đề của bài viết [[Các buổi thảo luận, định hướng, hỗ trợ giải pháp cho các nhu cầu công việc và công nghệ|Các buổi đáp ứng nhu cầu học cách sử dụng công cụ và tư duy lập trình cho nhu cầu công việc]] gồm có 3 phần:
 - Các buổi đáp ứng nhu cầu học
 - cách sử dụng công cụ và tư duy lập trình
 - cho nhu cầu công việc
 
-Chúng ta hãy nói thêm về những ý này.
+Chúng ta hãy nói thêm về từng ý này.
 
 ### Đáp ứng nhu cầu học không đồng nhất với giảng bài
 Bởi vì những buổi này để đáp ứng nhu cầu của người tham gia, nên tất cả sẽ cùng thảo luận với nhau để đạt mục tiêu của mình. Trong những cuộc thảo luận mở như vậy, bất kỳ ai cũng có thể hỏi, và ai trả lời được thì trả lời. Có thể sẽ có một ai đó biết nhiều câu trả lời hơn những người còn lại, nhưng điều đó là không quan trọng. Việc được hỏi cũng sẽ đảm bảo rằng ai cũng hiểu được vấn đề, và họ có đủ thời gian để tiếp thu và nghiền ngẫm trước khi tiếp tục nội dung khác. Những người khác khi giải thích cho họ thì cũng sẽ hiểu sâu hơn, vì cách học tốt nhất là dạy.
@@ -35,3 +35,9 @@ Có lẽ là giảm căng thẳng trong việc ổn định cuộc sống. Còn
 
 Không cho thời gian để tự học, hoặc có cho thì thấy bao nhiêu cũng không đủ, vì thấy quá rộng lớn
 [[Nỗi ám ảnh với sự hiệu quả có thể đến từ nỗi sợ chết]]
+
+## Lịch sử tên gọi
+- Các buổi chia sẻ tư duy dữ liệu, công cụ, hệ thống cho nhu cầu công việc
+- Các buổi đáp ứng nhu cầu học cách sử dụng công cụ và tư duy lập trình cho nhu cầu công việc
+- Các buổi thảo luận, đáp ứng nhu cầu công việc, nhu cầu công nghệ
+- [[14-10-26]] Các buổi thảo luận, định hướng, hỗ trợ giải pháp cho các nhu cầu công việc và công nghệ
