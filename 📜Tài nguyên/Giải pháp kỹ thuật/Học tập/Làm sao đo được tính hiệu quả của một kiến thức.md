@@ -16,4 +16,4 @@ Nếu họ biết rõ mình cần gì. Thứ hoang mang chỉ là vấn đề ko
 Liệt kê các nhu cầu của họ trước khi đến, rồi chấm điểm thỏa mãn các nhu cầu đó
 
 
-[[Một số ghi chép và suy nghĩ về dữ liệu trong giáo dục]]
+[[Một số ghi chép và suy nghĩ về điểm số và dữ liệu định lượng trong giáo dục]]

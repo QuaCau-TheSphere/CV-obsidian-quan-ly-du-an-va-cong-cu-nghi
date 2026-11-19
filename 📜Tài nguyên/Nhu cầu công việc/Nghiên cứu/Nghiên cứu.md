@@ -16,5 +16,5 @@ WHERE file.name!=this.file.name
 
 ## [The Academic Knowledge Management (AKM) system that 10x’d my research productivity | Chris Lovejoy](https://www.chrislovejoy.me/akm)
 
-Xem thêm:: [[⚡Hiểu biết sâu/Ξ Khái niệm/Nhân văn số|Các dự án, công cụ, tài nguyên cho nhân văn số]]
+Xem thêm:: [[Nhân văn số|Các dự án, công cụ, tài nguyên cho nhân văn số]]
 

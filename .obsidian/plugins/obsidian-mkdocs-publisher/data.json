@@ -38,7 +38,7 @@
           "commitMessage": "[skip netlify] PUBLISHER"
         },
         "verifiedRepo": false,
-        "rateLimit": 0
+        "rateLimit": 4999
       }
     ],
     "verifiedRepo": true,

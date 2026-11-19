@@ -1,11 +1,11 @@
 ---
 share: true
 created: 2024-09-21T21:29
-updated: 2026-09-28T21:16
+updated: 2026-11-11T21:30
 aliases:
   - Xây dựng hệ thống quản lý
 ---
-Lĩnh vực:: [[⚡Hiểu biết sâu/Ξ Khái niệm/Hệ thống thông tin]]
+Lĩnh vực:: [[Hệ thống thông tin]]
 Nhu cầu công nghệ:: [[Hệ thống quản lý kiến thức]]
 Nhu cầu công nghệ:: [[Viết tài liệu đặc tả yêu cầu]]
 

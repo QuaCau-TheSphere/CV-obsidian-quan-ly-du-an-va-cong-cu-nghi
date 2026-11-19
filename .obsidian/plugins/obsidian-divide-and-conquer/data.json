@@ -2,14 +2,13 @@
   "pluginFilterRegexes": [
     "hot-reload",
     "obsidian-divide-and-conquer",
-    "obsidian42-brat"
+    "Front Matter Title"
   ],
   "snippetFilterRegexes": [],
   "filterUsingDisplayName": true,
   "filterUsingAuthor": false,
   "filterUsingDescription": false,
-  "initializeAfterPluginChanges": true,
+  "initializeAfterPluginChanges": false,
   "reloadAfterPluginChanges": false,
-  "disabledStates": "{\"plugins\":[[\"front-matter-timestamps\",\"obsidian-excalidraw-plugin\",\"obsidian-contextual-typography\"]]}",
-  "snapshots": "{\"plugins\":[\"front-matter-timestamps\",\"obsidian-excalidraw-plugin\",\"obsidian-contextual-typography\"]}"
+  "bisectSessions": {}
 }

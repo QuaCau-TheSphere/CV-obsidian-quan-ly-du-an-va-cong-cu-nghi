@@ -1,10 +1,10 @@
 ---
 share: true
 created: 2024-08-31T22:26
-updated: 2026-01-14T13:11
+updated: 2026-11-11T21:19
 ---
 Nhu cầu công nghệ:: [[Hệ thống quản lý kiến thức]], [[Tài liệu động]]
-Lĩnh vực:: [[Sắp chữ, thiết kế, xuất bản]], [[⚡Hiểu biết sâu/Ξ Khái niệm/Hệ thống thông tin]]
+Lĩnh vực:: [[Sắp chữ, thiết kế, xuất bản]], [[Hệ thống thông tin]]
 [Misleading graph - Wikipedia](https://en.wikipedia.org/wiki/Misleading_graph)
 [perceptualedge.com/articles/visual\_business\_intelligence/save\_the\_pies\_for\_dessert.pdf](http://www.perceptualedge.com/articles/visual_business_intelligence/save_the_pies_for_dessert.pdf)
 [Future Text Publishing](https://futuretextpublishing.com)

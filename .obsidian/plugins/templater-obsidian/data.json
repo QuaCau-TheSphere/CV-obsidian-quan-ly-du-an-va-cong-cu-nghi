@@ -1,75 +1,38 @@
 {
+  "data_version": 2,
   "command_timeout": 5,
-  "templates_folder": "Ξ Thiết lập/Templates",
+  "templates_folder": "Ξ Meta/Bản mẫu",
   "templates_pairs": [],
-  "trigger_on_file_creation": true,
+  "trigger_on_file_creation_mode": "folder",
+  "only_trigger_for_matching_files": false,
   "auto_jump_to_cursor": true,
-  "enable_system_commands": true,
+  "jump_to_cursor_after_file_name": false,
   "shell_path": "",
-  "user_scripts_folder": "Ξ Thiết lập/Templates",
-  "enable_folder_templates": true,
+  "user_scripts_folder": "Ξ Thiết lập/Scripts",
   "folder_templates": [
     {
+      "folder": "/",
+      "template": "Ξ Meta/Bản mẫu/Ghi chú chung chung.md"
+    },
+    {
+      "folder": "Ξ Meta/Khái niệm",
+      "template": "Ξ Meta/Bản mẫu/Khái niệm.md"
+    },
+    {
       "folder": "📜Tài nguyên/Nhu cầu công việc",
-      "template": "Ξ Thiết lập/Templates/Tài nguyên/Nhu cầu công việc (template).md"
+      "template": "Ξ Meta/Bản mẫu/Nhu cầu công việc.md"
     },
     {
       "folder": "📜Tài nguyên/Nhu cầu công nghệ",
-      "template": "Ξ Thiết lập/Templates/Tài nguyên/Nhu cầu công nghệ (template).md"
-    },
-    {
-      "folder": "📜Tài nguyên/Tài nguyên/Hậu cần/Nơi gặp mặt trực tiếp/Theo thành phố/TPHCM/Địa điểm công cộng ở TPHCM",
-      "template": "Ξ Thiết lập/Templates/Tài nguyên/Nơi gặp mặt trực tiếp/Địa điểm công cộng (template).md"
-    },
-    {
-      "folder": "📜Tài nguyên/Nhu cầu công việc/Hậu cần/Nơi gặp mặt trực tiếp/Theo thành phố/TPHCM/Không gian làm việc chung ở TPHCM",
-      "template": "Ξ Thiết lập/Templates/Tài nguyên/Nơi gặp mặt trực tiếp/Không gian làm việc chung (template).md"
-    },
-    {
-      "folder": "📜Tài nguyên/Nhu cầu công việc/Hậu cần/Nơi gặp mặt trực tiếp/Theo thành phố/TPHCM/Phòng họp riêng ở TPHCM",
-      "template": "Ξ Thiết lập/Templates/Tài nguyên/Nơi gặp mặt trực tiếp/Phòng họp riêng (template).md"
-    },
-    {
-      "folder": "📜Tài nguyên/Nhu cầu công việc/Hậu cần/Nơi gặp mặt trực tiếp/Theo thành phố/TPHCM/Quán có phòng riêng ở TPHCM",
-      "template": "Ξ Thiết lập/Templates/Tài nguyên/Nơi gặp mặt trực tiếp/Quán có phòng riêng (template).md"
-    },
-    {
-      "folder": "📜Tài nguyên/Nhu cầu công việc/Hậu cần/Nơi gặp mặt trực tiếp/Theo thành phố/TPHCM/Quán không có phòng riêng ở TPHCM",
-      "template": "Ξ Thiết lập/Templates/Tài nguyên/Nơi gặp mặt trực tiếp/Quán không có phòng riêng (template).md"
-    },
-    {
-      "folder": "📜Tài nguyên/Giải pháp kỹ thuật/Hệ thống tri thức cộng đồng",
-      "template": "Ξ Thiết lập/Templates/Tài nguyên/Hệ thống tri thức cộng đồng (template).md"
-    },
-    {
-      "folder": "⚡Hiểu biết sâu/Ξ Khái niệm",
-      "template": "Ξ Thiết lập/Templates/Khái niệm.md"
-    },
-    {
-      "folder": "/",
-      "template": "Ξ Thiết lập/Templates/Ghi chú thông thường.md"
+      "template": "Ξ Meta/Bản mẫu/Nhu cầu công nghệ.md"
     }
   ],
-  "enable_file_templates": false,
-  "file_templates": [
-    {
-      "regex": ".*",
-      "template": ""
-    }
-  ],
+  "file_templates": [],
   "syntax_highlighting": true,
   "syntax_highlighting_mobile": true,
-  "enabled_templates_hotkeys": [
-    ""
-  ],
-  "startup_templates": [
-    ""
-  ],
-  "intellisense_render": 1,
-  "ignore_folders_on_creation": [
-    {
-      "folder": ""
-    }
-  ],
+  "enabled_templates_hotkeys": [],
+  "startup_templates": [],
+  "intellisense_render": "1",
+  "ignore_folders_on_creation": [],
   "enable_ribbon_icon": true
 }

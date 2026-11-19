@@ -13,4 +13,4 @@ Em dự tính với những ai thể hiện nhu cầu cao em sẽ mời họ tr�
 Em cảm ơn mọi người đã dành thời gian quan tâm.
 
 [[Bản khảo sát nhu cầu học lập trình]]
-Khái niệm:: [[⚡Hiểu biết sâu/Ξ Khái niệm/Nghiên cứu]]
+Khái niệm:: [[Ξ Meta/Khái niệm/Nghiên cứu]]

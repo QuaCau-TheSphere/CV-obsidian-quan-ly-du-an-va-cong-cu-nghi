@@ -47,7 +47,7 @@ Việc toàn bộ câu trả lời được thu gọn lại chỉ còn bằng m�
 
 Bởi vì [[Hành vi và phản ứng là những thứ native trong môi trường máy tính]], nên [[Ta không tận dụng hết được môi trường máy tính khi chỉ bắt chước môi trường giấy]]. [[Việc web dùng ẩn dụ trang giấy giới hạn cách nghĩ của ta về web]]. [[Media trên internet khác hẳn media trên các phương tiện ở chỗ người tiêu dùng có thể tương tác với nó]]
 
-[[Một văn bản không nên chỉ là thứ để truyền đạt thông tin hay hiểu biết một chiều và thụ động, mà còn nên trở thành một sân chơi cho người đọc khám phá]]. Về lý thuyết thì việc đưa liên kết không phải chỉ là để đọc bài viết, mà còn là để khám phá một sân chơi. Sân chơi đó không chỉ có mỗi ảnh hay video, mà còn có thể là [[Tạo đồ thị mạng lưới, hệ thống phi tuyến|Đồ thị mạng lưới]], [[Tài liệu động]], [[Game, truyện tương tác]], [[Explorable explanation thiên về toán, còn data journalism thiên về thống kê dữ liệu\|Explorable explanation, data journalism]], [[⚡Hiểu biết sâu/Ξ Khái niệm/Nhân văn số]]
+[[Một văn bản không nên chỉ là thứ để truyền đạt thông tin hay hiểu biết một chiều và thụ động, mà còn nên trở thành một sân chơi cho người đọc khám phá]]. Về lý thuyết thì việc đưa liên kết không phải chỉ là để đọc bài viết, mà còn là để khám phá một sân chơi. Sân chơi đó không chỉ có mỗi ảnh hay video, mà còn có thể là [[Tạo đồ thị mạng lưới, hệ thống phi tuyến|Đồ thị mạng lưới]], [[Tài liệu động]], [[Game, truyện tương tác]], [[Explorable explanation thiên về toán, còn data journalism thiên về thống kê dữ liệu\|Explorable explanation, data journalism]], [[Nhân văn số]]
 
 Bài cụ thể: [[Làm thông điệp trở nên hấp dẫn và trải nghiệm được]]
 

@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-08-08T20:56
-updated: 2026-09-23T13:05
+updated: 2026-11-11T21:33
 title: Làm sao để một người có thể tìm đến tài nguyên tốt nhất cho nhu cầu của mình một cách nhanh nhất?
 description: Một hệ thống để một người có thể tìm đến tài nguyên tốt nhất cho nhu cầu của họ một cách nhanh nhất là điều mà nền kinh tế tri thức đang hướng đến. Khi đạt được điều đó, nó có loại hết cò, thay thế các doanh nghiệp lớn, đưa mọi thứ về tay từng người và cộng đồng. Liệu rằng các hệ thống thông tin hay bản đồ cộng đồng mà rất nhiều bên đã cố gắng triển khai đã có phải là giải pháp hiệu quả chưa?
 aliases:
@@ -24,7 +24,7 @@ Làm sao để một người có thể tìm đến tài nguyên tốt nhất ch
 
 Có hai loại không biết: biết là mình không biết, và không biết là mình không biết. Và thường chúng hòa trộn vào nhau. (Nếu là điều mình không biết là không biết thì có lẽ câu hỏi này sẽ trở thành [[Làm sao để tìm được thứ cần tìm khi không biết từ khóa chính xác của nó|Làm sao để tìm được thứ cần tìm khi không biết từ khóa chính xác của nó?]])
 
-Một hệ thống để một người có thể tìm đến tài nguyên tốt nhất cho nhu cầu của họ một cách nhanh nhất là điều mà [[Nền kinh tế tri thức.canvas|nền kinh tế tri thức]] đang hướng đến. Khi đạt được điều đó, nó có loại hết cò, thay thế các doanh nghiệp lớn, đưa mọi thứ về tay từng người và cộng đồng. Liệu rằng các [[⚡Hiểu biết sâu/Ξ Khái niệm/Hệ thống thông tin]] hay bản đồ cộng đồng mà rất nhiều bên đã cố gắng triển khai đã có phải là giải pháp hiệu quả chưa?
+Một hệ thống để một người có thể tìm đến tài nguyên tốt nhất cho nhu cầu của họ một cách nhanh nhất là điều mà [[Nền kinh tế tri thức.canvas|nền kinh tế tri thức]] đang hướng đến. Khi đạt được điều đó, nó có loại hết cò, thay thế các doanh nghiệp lớn, đưa mọi thứ về tay từng người và cộng đồng. Liệu rằng các [[Hệ thống thông tin (kn)]] hay bản đồ cộng đồng mà rất nhiều bên đã cố gắng triển khai đã có phải là giải pháp hiệu quả chưa?
 
 ## Các kỹ thuật, phương thức để giúp một người tiếp cận được tài nguyên tốt nhất cho nhu cầu của họ
 ```dataview
@@ -61,11 +61,7 @@ Làm sao để các chương trình ghi chú có cả instruction, mental model,
 ## Nơi thảo luận
 ![](https://i.imgur.com/pvuBJff.png)
 
-Lĩnh vực:: [[⚡Hiểu biết sâu/Ξ Khái niệm/Hệ thống thông tin]], [[Xây dựng mạng lưới, hệ sinh thái]]
+Lĩnh vực:: [[Hệ thống thông tin]], [[Xây dựng mạng lưới, hệ sinh thái]]
 Nhu cầu công nghệ:: [[Tài liệu động]]
-Khái niệm:: [[Sự không biết]]
+Khái niệm:: [[Không biết]]
 [[Cứt bò cứt ngựa trong thời đại dữ liệu]]
-
-Khái niệm:: 
-
-Nguồn:: 

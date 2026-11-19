@@ -15,7 +15,7 @@ Do tôi chỉ muốn viết nhanh, nên tôi sẽ không tóm tắt lại nhữn
 
 Điểm khác biệt là ở bài nói chuyện, việc vào rừng tìm ý tưởng còn ngụ ý là chỉ dùng logic thì không đủ để ra ý tưởng mới, mà còn phải dùng bản năng, trực giác, trí tưởng tượng, v.v. Còn với ý của CPG Grey thì có lẽ chỉ đơn giản là chịu khó dấn thân vào những thứ mình không biết, đi theo sự tò mò của mình.
 
-Một số ý khác cũng có thể mở rộng thêm: [[Ý tưởng]], [[Trực giác]], [[Sự không biết|Điều mình không biết là mình không biết]]
+Một số ý khác cũng có thể mở rộng thêm: [[Ý tưởng]], [[Trực giác]], [[Không biết|Điều mình không biết là mình không biết]]
 
 ## Lịch sử của loài người là sự mở rộng nhận thức 
 Ý này có lẽ được triển khai tốt nhất ở các thảo luận về *công cụ nghĩ*. Lập luận của nó có thể bắt đầu bằng nhận định sau:

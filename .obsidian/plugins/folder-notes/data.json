@@ -3,7 +3,7 @@
   "ctrlKey": true,
   "altKey": false,
   "hideFolderNote": true,
-  "templatePath": "Ξ Thiết lập/Templates/Tài nguyên/Ghi chú thư mục.md",
+  "templatePath": "Ξ Meta/Bản mẫu/Ghi chú thư mục.md",
   "autoCreate": false,
   "autoCreateFocusFiles": true,
   "autoCreateForAttachmentFolder": false,
@@ -13,7 +13,7 @@
   "whitelistFolders": [],
   "showDeleteConfirmation": true,
   "underlineFolder": true,
-  "stopWhitespaceCollapsing": false,
+  "stopWhitespaceCollapsing": true,
   "underlineFolderInPath": true,
   "openFolderNoteOnClickInPath": true,
   "openInNewTab": false,
@@ -52,27 +52,26 @@
     "hideFolderOverview": false,
     "useActualLinks": false,
     "fmtpIntegration": false,
-    "titleSize": 1,
+    "titleSize": 2,
     "isInCallout": false,
     "useWikilinks": true
   },
   "useSubmenus": true,
   "syncMove": true,
   "frontMatterTitle": {
-    "enabled": false,
+    "enabled": true,
     "explorer": true,
-    "path": true
+    "path": false
   },
-  "settingsTab": "path",
+  "settingsTab": "general",
   "supportedFileTypes": [
-    "md",
-    "canvas"
+    "md"
   ],
   "boldName": false,
   "boldNameInPath": false,
   "cursiveName": false,
   "cursiveNameInPath": false,
-  "disableOpenFolderNoteOnClick": true,
+  "disableOpenFolderNoteOnClick": false,
   "openByClick": true,
   "openWithCtrl": false,
   "openWithAlt": false,
@@ -102,11 +101,11 @@
     "string": "",
     "hideInSettings": false
   },
-  "hideCollapsingIcon": true,
+  "hideCollapsingIcon": false,
   "hideCollapsingIconForEmptyFolders": false,
   "tabManagerEnabled": true,
   "ignoreAttachmentFolder": true,
-  "deleteFilesAction": "obsidianTrash",
+  "deleteFilesAction": "trash",
   "openSidebar": {
     "mobile": false,
     "desktop": true

@@ -552,5 +552,21 @@
       ],
       "key": "E"
     }
+  ],
+  "obsidian-editor-shortcuts:toggleCase": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "C"
+    }
+  ],
+  "note-refactor-plus:extract-with-default-profile": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "N"
+    }
   ]
 }

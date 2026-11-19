@@ -6,7 +6,7 @@ updated: 2026-09-21T22:44
 title: Làm sao để có một buổi khai vấn (mentor) tốt?
 description: Làm sao để biết được điều mình cần biết mà không biết?
 ---
-Khi một người tìm sự khai vấn (mentor), họ đang muốn biết những gì mình cần biết mà không biết. Vấn đề được đặt ra có thể đa dạng, nhưng có lẽ về bản chất đều thuộc vào một trong hai loại [[Sự không biết|không biết]] sau: sự không biết mà mình biết (known unknown), và sự không biết mà mình không biết (unknown unknown). Với loại đầu, ta đã biết *tên gọi* của thứ mình còn thiếu, chỉ là không biết nó *nằm ở đâu*. Còn với loại thứ hai, ta không biết tên gọi của nó luôn. 
+Khi một người tìm sự khai vấn (mentor), họ đang muốn biết những gì mình cần biết mà không biết. Vấn đề được đặt ra có thể đa dạng, nhưng có lẽ về bản chất đều thuộc vào một trong hai loại [[Không biết|không biết]] sau: sự không biết mà mình biết (known unknown), và sự không biết mà mình không biết (unknown unknown). Với loại đầu, ta đã biết *tên gọi* của thứ mình còn thiếu, chỉ là không biết nó *nằm ở đâu*. Còn với loại thứ hai, ta không biết tên gọi của nó luôn. 
 
 Đây là một số vấn đề thiên nhiều về dạng mình không biết là mình không biết:
 - Tôi thấy mông lung, không biết mình muốn gì và nên làm gì

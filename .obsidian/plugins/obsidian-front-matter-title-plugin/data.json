@@ -1,9 +1,9 @@
 {
-  "version": "4.1.1",
+  "version": "4.3.0",
   "templates": {
     "common": {
       "main": "title",
-      "fallback": "fallback title"
+      "fallback": "fallback_title"
     }
   },
   "rules": {
@@ -16,15 +16,15 @@
       "value": ""
     }
   },
-  "debug": false,
+  "debug": true,
   "boot": {
-    "delay": 5000,
+    "delay": 1000,
     "background": true
   },
   "features": {
     "alias": {
       "enabled": true,
-      "strategy": "ensure",
+      "strategy": "adjust",
       "validator": "fr",
       "templates": {
         "main": "",
@@ -47,7 +47,7 @@
       }
     },
     "header": {
-      "enabled": true,
+      "enabled": false,
       "templates": {
         "main": "",
         "fallback": ""
@@ -76,6 +76,7 @@
     },
     "suggest": {
       "enabled": true,
+      "insertAlias": true,
       "templates": {
         "main": "",
         "fallback": ""
@@ -120,9 +121,7 @@
     }
   },
   "processor": {
-    "args": [
-      "if (title.slice(-1) === \"？\") return title.replace(/？$/g, \"?\")"
-    ],
-    "type": "function"
+    "args": [],
+    "type": null
   }
 }

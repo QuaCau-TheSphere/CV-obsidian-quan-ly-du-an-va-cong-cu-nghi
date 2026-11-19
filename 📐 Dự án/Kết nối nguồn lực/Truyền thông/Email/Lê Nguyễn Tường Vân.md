@@ -12,7 +12,7 @@ Mình tên là Lý Minh Nhật, là người sáng lập ra dự án Quả Cầu
 - Xã hội học số: Đồ thị mạng lưới 100+ niềm tin
 - Văn hoá số: Các cuộc đối thoại đang được chia sẻ như thế nào? 
 
-Bạn cũng có thể đọc thêm các ghi chú của bọn mình về [[⚡Hiểu biết sâu/Ξ Khái niệm/Nhân văn số|Các dự án, công cụ, tài nguyên cho nhân văn số]]. Ngoài ra bọn mình cũng tổ chức [[Các buổi thảo luận, định hướng, hỗ trợ giải pháp cho các nhu cầu công việc và công nghệ]].
+Bạn cũng có thể đọc thêm các ghi chú của bọn mình về [[Nhân văn số|Các dự án, công cụ, tài nguyên cho nhân văn số]]. Ngoài ra bọn mình cũng tổ chức [[Các buổi thảo luận, định hướng, hỗ trợ giải pháp cho các nhu cầu công việc và công nghệ]].
 
 Một quan sát của mình: [[Ngoài việc sử dụng mô hình chủ đề và tạo cơ sở dữ liệu, các dự án nhân văn số dường như không sử dụng các lĩnh vực khác của công nghệ thông tin]]. Điều này dẫn đến câu hỏi là liệu [[❓Nhân văn chỉ quan tâm đến việc lưu trữ, hiểu dữ liệu và tạo ra câu chuyện hay]] hay không, hay nó còn có những mục tiêu khác? Ví dụ, việc thúc đẩy sự đối thoại có được xem là một mục tiêu của ngành này, và như vậy, việc xây dựng một hệ thống để thúc đẩy sự đối thoại có được xem là một dự án nhân văn số?
 

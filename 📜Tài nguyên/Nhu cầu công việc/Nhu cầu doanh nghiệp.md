@@ -40,4 +40,4 @@ LLM tốt nhất vào thời điểm hiện tại về một nhiệm vụ nào �
 
 Nghi định 80, thông tư 06 cho DNNVV
 
-[[Tự trị dữ liệu, local-first|local-first]]
+[[Tự trị dữ liệu, local-first, phần mềm dẻo|local-first]]

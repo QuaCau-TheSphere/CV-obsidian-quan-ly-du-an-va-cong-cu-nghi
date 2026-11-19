@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2025-12-31T11:01
-updated: 2026-09-21T22:44
+updated: 2026-11-11T00:44
 ---
 # Khi nào thì Google Sheet hoặc Notion không phù hợp để dùng?
 Theo dõi protocol quan trọng
@@ -16,7 +16,7 @@ Bản chất của việc xây dựng danh bạ là gì? Là [[Phân loại|phâ
 [[Thời gian để ta thấy không bị ngắt mạch là 100 ms]]
 
 [[Việc lưu dữ liệu ở các công cụ khác nhau tạo thành các silo thông tin]]
-Khi nói tới việc xây dựng một [[⚡Hiểu biết sâu/Ξ Khái niệm/Hệ thống thông tin]] cho một tổ chức, chẳng hạn như việc xây dựng danh bạ để [[Quản lý các mối quan hệ]] , thường 
+Khi nói tới việc xây dựng một [[Hệ thống thông tin (kn)]] cho một tổ chức, chẳng hạn như việc xây dựng danh bạ để [[Quản lý các mối quan hệ]] , thường 
 [[Excel là loài gián trong ngành phần mềm]]
 [[Sản phẩm no code đem đến sự phản hồi tức thời]]
 [[Ưu tiên giao thức hơn nền tảng]]
@@ -77,3 +77,6 @@ Nhưng vấn đề là bạn khó mà chuyển đổi từ SaaS sang giải phá
 - [[Văn bản thuần là dạng tổ chức dữ liệu đơn giản nhất]]
 - [[Các buổi thảo luận, định hướng, hỗ trợ giải pháp cho các nhu cầu công việc và công nghệ]]
 [[Notion]]
+
+
+Lĩnh vực:: [[Thiết kế hòa nhập]]

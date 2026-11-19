@@ -108,7 +108,7 @@ Hoặc cũng có thể có câu trả lời rồi mà mình chưa biết. Nếu 
 - [[Điều đã biết là đã biết được dùng để lên kế hoạch chính. Điều không biết mà đã biết được dùng để lên kế hoạch dự phòng. Điều đã biết là không biết thì cần nghiên cứu thêm]]
 
 
-Khái niệm:: [[Mô hình tâm trí]], [[Sự không biết]]
+Khái niệm:: [[Mô hình tâm trí]], [[Không biết]]
 
 %%
 Đầu tiên, hãy hiểu rằng một từ được định nghĩa bởi một tổ hợp các từ khóa khác. Ví dụ, một người nước ngoài đang học tiếng Việt khi muốn nói về con mèo nhưng không biết tiếng Việt gọi con mèo như thế nào, thì có thể họ sẽ hỏi một câu như này:

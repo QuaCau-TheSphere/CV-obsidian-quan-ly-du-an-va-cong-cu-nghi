@@ -23,7 +23,7 @@ Có thì tốt:
 - Có bản web 
 
 ## Giải pháp 
-Về lâu dài thì cần chuyển đổi sang các nền tảng có cấp API, hoặc tốt nhất là [[Tự trị dữ liệu, local-first|local-first]]. Điều đó đòi hỏi người mình chat cùng cũng phải chuyển đổi theo. Nếu điều đó chưa làm được ngay thì bài toán sẽ trở thành [lấy dữ liệu từ các phần mềm không cung cấp API](https://lậptrình.quảcầu.cc/📎Nhu%20cầu%20công%20nghệ/Lấy%20dữ%20liệu%20từ%20các%20phần%20mềm%20không%20cung%20cấp%20API?utm_source=Vault+C+Obsidian%2C+quản+lý+dự+án+và+công+cụ+nghĩ+(Dự+án)&utm_medium=Vault&utm_campaign=C2&utm_content=📜Tài+nguyên%2FNhu+cầu+công+nghệ%2FHệ+thống+thông+tin%2FTrích+xuất+và+lọc+thông+tin+từ+các+nền+tảng+nhắn+tin.md&utm_term=). Đây là một [demo](https://anxin.quacau.deno.net/) về việc chuyển tiếp thông báo nhận được trên Android sang một nơi khác.
+Về lâu dài thì cần chuyển đổi sang các nền tảng có cấp API, hoặc tốt nhất là [[Tự trị dữ liệu, local-first, phần mềm dẻo|local-first]]. Điều đó đòi hỏi người mình chat cùng cũng phải chuyển đổi theo. Nếu điều đó chưa làm được ngay thì bài toán sẽ trở thành [lấy dữ liệu từ các phần mềm không cung cấp API](https://lậptrình.quảcầu.cc/📎Nhu%20cầu%20công%20nghệ/Lấy%20dữ%20liệu%20từ%20các%20phần%20mềm%20không%20cung%20cấp%20API?utm_source=Vault+C+Obsidian%2C+quản+lý+dự+án+và+công+cụ+nghĩ+(Dự+án)&utm_medium=Vault&utm_campaign=C2&utm_content=📜Tài+nguyên%2FNhu+cầu+công+nghệ%2FHệ+thống+thông+tin%2FTrích+xuất+và+lọc+thông+tin+từ+các+nền+tảng+nhắn+tin.md&utm_term=). Đây là một [demo](https://anxin.quacau.deno.net/) về việc chuyển tiếp thông báo nhận được trên Android sang một nơi khác.
 
 ## Xem thêm
 Việc [[Trích xuất và lọc thông tin từ các nền tảng nhắn tin]] sẽ hữu ích cho các công việc sau:
