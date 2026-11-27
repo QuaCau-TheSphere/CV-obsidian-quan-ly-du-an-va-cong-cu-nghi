@@ -1,9 +1,10 @@
 ---
 share: true
 created: 2026-09-19T16:15
-updated: 2026-09-19T16:19
+updated: 2026-11-26T13:55
 ---
-Khái niệm:: 
+Khái niệm:: [[Hiệu quả]], [[Kiến thức, tri thức]]
+
 [[Hiểu biết không chỉ để mình làm một cái gì đó, mà còn để mình không làm một cái gì đó]]
 [[Chúng ta săn tìm và tích trữ thông tin giống như săn tìm và tích trữ lương thực]]
 [[Hiểu biết sâu làm ta thấy khoái cảm]]
@@ -16,4 +17,5 @@ Nếu họ biết rõ mình cần gì. Thứ hoang mang chỉ là vấn đề ko
 Liệt kê các nhu cầu của họ trước khi đến, rồi chấm điểm thỏa mãn các nhu cầu đó
 
 
-[[Một số ghi chép và suy nghĩ về điểm số và dữ liệu định lượng trong giáo dục]]
+[[Một số suy nghĩ về một buổi chuyên đề về dữ liệu trong giáo dục]]
+[[❓Các dự án giáo dục đo lường mức độ thành công của mình thế nào]]

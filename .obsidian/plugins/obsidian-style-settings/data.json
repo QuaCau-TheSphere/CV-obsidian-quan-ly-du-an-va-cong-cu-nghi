@@ -2,5 +2,6 @@
   "catppuccin-theme-settings@@catppuccin-theme-accents": "ctp-accent-sapphire",
   "quick-explorer@@qe-hide-breadcrumbs": true,
   "anuppuccin-theme-settings@@anuppuccin-light-theme-accents": "ctp-accent-light-sapphire",
-  "catppuccin-heading-settings@@ctp-h2": "var(--ctp-accent)"
+  "catppuccin-heading-settings@@ctp-h2": "var(--ctp-accent)",
+  "quick-explorer@@qe-hide-preview-toggle": true
 }

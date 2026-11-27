@@ -8,7 +8,6 @@
   "delayAddingTimestamps": 1000,
   "delayModifiedUpdate": 1000,
   "excludedFolders": [
-    "Ξ Thiết lập", 
     "Ξ Meta/Bản mẫu"
   ],
   "customCommand": "",

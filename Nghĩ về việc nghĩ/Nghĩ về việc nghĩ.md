@@ -1,12 +1,12 @@
 ---
 share: true
 created: 2023-11-14T14:25
-updated: 2026-05-12T23:39
+updated: 2026-11-19T20:43
 ---
 
 ```dataview
 LIST rows.file.link
-FROM "⚡Hiểu biết sâu/Nghĩ về việc nghĩ" 
+FROM "Nghĩ về việc nghĩ" 
 WHERE file.name!=this.file.name
-GROUP BY split(file.folder, "/")[2]
+GROUP BY split(file.folder, "/")[1]
 ```

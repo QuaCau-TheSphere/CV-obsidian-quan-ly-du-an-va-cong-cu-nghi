@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-03-11T14:35
-updated: 2026-11-05T00:59
+updated: 2026-11-26T21:17
 description: Liệu có những công việc nào mà làm đa nhiệm được tốt không?
 cssclasses:
   - wide-table
@@ -154,3 +154,20 @@ Xem thêm:: [[Bảng quan trọng – khẩn cấp]]
 
 Khái niệm:: [[Chú ý, tập trung]]
 
+## Các tình huống nhức đầu
+### Do đi nắng
+
+### Đã tập trung đọc trong ngày
+Video essay
+
+### Bên ngoài hát hò om sòm
+Video essay
+
+### Mệt do đi ra ngoài cả ngày
+### Nhức đầu do có quá nhiều thứ khiến mình phải nghĩ cùng lúc
+
+### Buồn ngủ nhưng thà không ngủ còn hơn
+Những thứ siêu gây chú ý: phim, tư liệu lịch sử 
+
+### Buổi chiều không làm việc được
+Nghe nhạc

@@ -3,7 +3,7 @@ share: true
 created: 2026-09-05T20:19
 updated: 2026-11-19T20:26
 ---
-Khái niệm:: [[Hiểu]]
+Khái niệm:: [[Hiểu, lý giải, giải thích]]
 
 Accumulating tabs, saving PDFs, and making bookmarks feels like progress, but we systematically overrate its value. [Understanding requires effortful engagement](https://notes.andymatuschak.org/zX1WtJ4ouE8sjN1NgWHsGVg8ZnVfp5Kz74Vs); you are not likely to draw much understanding from a folder of barely-skimmed PDFs.
 

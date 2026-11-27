@@ -1,9 +1,9 @@
 ---
 share: true
 created: 2023-06-28T21:12
-updated: 2026-09-12T23:52
+updated: 2026-11-25T16:44
 ---
-Nguồn::
+Khái niệm:: [[Hiểu, lý giải, giải thích]]
 [[Con người chuyển từ kỹ năng này sang kỹ năng khác ngay cả khi họ chỉ có một khái niệm mơ hồ về đích đến cuối cùng]]
 [[Chúng ta đi tìm hạnh phúc trên những máy chạy bộ]] 
 

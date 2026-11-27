@@ -57,7 +57,7 @@ Thế giới hậu công nghiệp bị bão hoà bởi sản phẩm. Con ngườ
 
 Google khám phá vì muốn hỏi be where the next great thing is going to happen
 
-[[Sự đáp ứng đòi hỏi ta nhận diện được rằng ta không thể hoàn toàn biết được tương lai của mình]]. Chuyển chiến lược từ cố gắng đoán tương lai đến việc thích ứng với nó
+[[Sự thích nghi đòi hỏi ta nhận diện được rằng ta không thể hoàn toàn biết được tương lai của mình]]. Chuyển chiến lược từ cố gắng đoán tương lai đến việc thích ứng với nó
 
 Có một biên giới để có sự cân bằng nội môi. Biên giới này sẽ có vòng lặp dương và càng ngày càng khóa mình vào đó
 Sự kháng cự lại với môi trường bằng cách điều chỉnh môi trường để giảm số input có thể có 

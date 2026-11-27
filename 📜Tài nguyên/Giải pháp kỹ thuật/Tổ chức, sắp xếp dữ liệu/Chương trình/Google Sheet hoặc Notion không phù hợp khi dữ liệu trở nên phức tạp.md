@@ -45,7 +45,7 @@ Thông thường với mục tiêu quản lý thì tới đây là ổn rồi. N
 | Người dùng có thể lọc                                                            | <span style="color:green">Có</span>                                                                | Phải cài đặt thêm                                     |
 | Chi phí                                                                          | Phải mua tên miền và host                                                                          | <span style="color:green">Chỉ cần mua tên miền</span> |
 | Tốc độ tải                                                                       | Trang hơi phức tạp là dễ bị chậm                                                                   | <span style="color:green">Luôn nhanh</span>           |
-| Đáp ứng [[Thiết kế hòa nhập]]                                                    | Không                                                                                              | <span style="color:green">Tốt</span>                  |
+| Đáp ứng [[📜Tài nguyên/Lĩnh vực/Thiết kế hòa nhập/Thiết kế hòa nhập]]                                                    | Không                                                                                              | <span style="color:green">Tốt</span>                  |
 | Sử dụng thiết kế riêng                                                           | Không                                                                                              | <span style="color:green">Có</span>                   |
 | Người dùng có thể tự triển khai trên máy của họ với ít rào cản về kiến thức nhất | Không                                                                                              | <span style="color:green">Có</span>                   |
 
@@ -79,4 +79,4 @@ Nhưng vấn đề là bạn khó mà chuyển đổi từ SaaS sang giải phá
 [[Notion]]
 
 
-Lĩnh vực:: [[Thiết kế hòa nhập]]
+Lĩnh vực:: [[📜Tài nguyên/Lĩnh vực/Thiết kế hòa nhập/Thiết kế hòa nhập]]

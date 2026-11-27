@@ -13,6 +13,6 @@ Những thứ này là những thứ quen thuộc với người đọc web. Đi
 [[Thiết lập môi trường cho việc đọc PDF thường xuyên]]
 
 [Enhanced publication - Wikipedia](https://en.wikipedia.org/wiki/Enhanced_publication)
-Lĩnh vực:: [[Thiết kế hòa nhập]]
+Lĩnh vực:: [[📜Tài nguyên/Lĩnh vực/Thiết kế hòa nhập/Thiết kế hòa nhập]]
 
 [accessible HTML - arXiv info](https://info.arxiv.org/about/accessible_HTML.html)

@@ -1,13 +1,13 @@
 ---
 share: true
 created: 2023-09-05T16:17
-updated: 2026-05-12T23:39
+updated: 2026-11-21T15:26
 ---
 Khái niệm:: [[Triết học]]
 
 ```dataview
 LIST
-FROM "⚡Hiểu biết sâu/Nghĩ về việc nghĩ/Triết học công nghệ" 
+FROM "Triết học/Triết học công nghệ" 
 WHERE file.name != this.file.name
 ```
 

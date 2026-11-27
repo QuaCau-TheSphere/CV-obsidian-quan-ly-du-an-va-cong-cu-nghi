@@ -1,6 +1,6 @@
 ---
 created: 2023-05-26T14:51
-updated: 2026-08-10T20:43
+updated: 2026-11-27T16:30
 ---
 Nhu cầu:: 		nc, dy, tl
 Nhu cầu dẫn tới:: 		ncdt, ch, mt
@@ -36,7 +36,11 @@ Tính năng:: 		tn
 
 Hình thức:: 		ht
 
-[[Luật Việt Nam]] 		lvn
+Nhu cầu công việc:: 		nccv
+Nhu cầu công nghệ:: 		nccn
+Lĩnh vực:: 		lv
+
+
 ## Code nhanh
 ### Bảng
 | Thành quả mong muốn | Giả thiết | Công việc |\n| ------------------- | --------- | --------- |		tqmm

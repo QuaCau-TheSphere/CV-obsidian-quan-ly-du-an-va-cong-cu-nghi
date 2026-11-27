@@ -1,8 +1,11 @@
 ---
 share: true
 created: 2023-09-05T16:17
-updated: 2026-05-12T23:39
+updated: 2026-11-26T13:54
 ---
-Khái niệm:: 
 
-Nguồn:: [[Nguyễn Đức Lộc]] 
+```dataview
+LIST rows.file.link
+WHERE contains(khái-niệm, [[]])
+GROUP BY split(file.folder, "/")[0]
+```

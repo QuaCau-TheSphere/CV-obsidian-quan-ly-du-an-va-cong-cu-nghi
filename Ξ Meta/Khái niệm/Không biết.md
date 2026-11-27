@@ -6,7 +6,7 @@ aliases:
   - Sự không biết là mình không biết
   - Điều mình không biết là mình không biết
 ---
-[[Bất ngờ]]
+[[Bất định, bất ngờ]]
 ```dataview
 LIST rows.file.link
 from [[]]

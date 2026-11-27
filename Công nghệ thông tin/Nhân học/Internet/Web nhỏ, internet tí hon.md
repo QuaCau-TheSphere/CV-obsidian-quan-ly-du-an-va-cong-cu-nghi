@@ -6,7 +6,10 @@ aliases:
   - small web
   - cozy web
   - tiny internet
+  - văn hóa internet
 ---
+https://youtu.be/SM-FF0DEl50?si=bHw6eg9Zf3BvuBPI
+https://youtu.be/VUGpvb6Lk6M?si=ISwU9vEdJ79fsGKi
 [alive internet theory - by Spencer Chang](https://news.spencer.place/p/alive-internet-theory)
 [𝓽𝓲𝓷𝔂 𝓲𝓷𝓽𝓮𝓻𝓷𝓮𝓽𝓼](https://tiny-inter.net/?utm_source=invited_by_Spencer_Chang)
 ![Kagi Small Web - YouTube](https://www.youtube.com/watch?v=af0OjIkt9dY&pp=0gcJCU0KAYcqIYzv)
