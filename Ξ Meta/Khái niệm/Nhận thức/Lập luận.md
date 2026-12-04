@@ -1,8 +1,10 @@
 ---
 share: true
 created: 2023-09-05T16:17
-updated: 2026-05-12T23:39
+updated: 2026-12-04T17:34
 ---
-Khái niệm:: 
-
-Nguồn:: 
+```dataview
+LIST rows.file.link
+WHERE contains(khái-niệm, [[]])
+GROUP BY split(file.folder, "/")[2]
+```

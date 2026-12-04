@@ -1,0 +1,15 @@
+---
+share: true
+created: 2026-07-16T13:50
+updated: 2026-12-04T17:21
+title: Kiến thức chung về phỏng vấn
+---
+[[Quản lý dự án, phát triển sản phẩm, xây dựng tổ chức/Phát triển sản phẩm/Nghiên cứu, tìm ý tưởng/Người dùng/Phỏng vấn/Phỏng vấn|Phỏng vấn trong phát triển sản phẩm]]
+```dataview
+LIST rows.file.link
+FROM "Phương pháp luận/Định tính/Phỏng vấn"
+GROUP BY split(file.folder, "/")[3]
+WHERE file.name != this.file.name
+```
+
+Khái niệm:: [[Ξ Meta/Khái niệm/Phỏng vấn]]

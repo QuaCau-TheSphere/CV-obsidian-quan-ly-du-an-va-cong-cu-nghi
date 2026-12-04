@@ -2,7 +2,7 @@
 share: true
 updated: 2026-11-17T16:07
 ---
-Khái niệm:: 
+Khái niệm:: [[Ý hướng]], [[Ý thức]]
 <% tp.file.cursor() %>
 
-Trích từ:: [[Cơ sở triết học trong tâm lý học]]
+Nguồn:: [[Bùi Văn Nam Sơn]]

@@ -1,18 +1,16 @@
 ---
 share: true
 created: 2023-09-05T16:17
-updated: 2026-05-12T23:39
+updated: 2026-12-04T17:36
 ---
 Khái niệm:: [[Nhận thức]], [[Ngôn ngữ]]
 
-
 # Nhận biết, hiểu và hiểu biết
-
 ## 1. 
-Tiếng Việt rất không thuận lợi cho việc tìm hiểu các mức độ nhận thức. Không phải vì chúng ta thiếu chữ, mà bởi chúng ta hay nói tắt, dùng chữ ẩu, không nhất quán và đặc biệt mơ hồ trong suy nghĩ. Vì thế các thuật ngữ Phật học không có cơ sở ngôn ngữ, nên không có chức năng gợi ý, khó suy diễn thành nội hàm, nên lại càng lộn xộn.
+Tiếng Việt rất không thuận lợi cho việc tìm hiểu các mức độ nhận thức. Không phải vì chúng ta thiếu chữ, mà bởi chúng ta hay nói tắt, dùng chữ ẩu, không nhất quán và đặc biệt mơ hồ trong suy nghĩ. Vì thế các thuật ngữ Phật học không có cơ sở ngôn ngữ, nên không có chức năng gợi ý, khó suy diễn thành nội hàm, nên lại càng lộn xộn.
 
 ## 2. 
-Đặc biệt trong tiếng Việt có chữ "biết" có hai nghĩa: biết sơ sơ, loáng thoáng "biết rồi". Chữ "biết" này ở dưới mức "hiểu". Vì hiểu đã là bạn bè, còn "tao có biết thằng đó", có khi biết mặt chưa chắc đã biết tên 🙂. Tuy nhiên, lại có chữ "biết" khác cao hơn hiểu, như khi hiểu một đề tài nào đó khó, chưa phải là expert (chuyên gia) là người "biết" lĩnh vực đó. Có lẽ tình trạng này sinh ra vì thói nói tắt "nhận biết" tức là chưa hiểu, hiểu thật sâu, thật kỹ, có thể biến hóa, tìm căn nguyên mới gọi là "hiểu biết".
+Đặc biệt trong tiếng Việt có chữ "biết" có hai nghĩa: biết sơ sơ, loáng thoáng "biết rồi". Chữ "biết" này ở dưới mức "hiểu". Vì hiểu đã là bạn bè, còn "tao có biết thằng đó", có khi biết mặt chưa chắc đã biết tên 🙂. Tuy nhiên, lại có chữ "biết" khác cao hơn hiểu, như khi hiểu một đề tài nào đó khó, chưa phải là expert (chuyên gia) là người "biết" lĩnh vực đó. Có lẽ tình trạng này sinh ra vì thói nói tắt "nhận biết" tức là chưa hiểu, hiểu thật sâu, thật kỹ, có thể biến hóa, tìm căn nguyên mới gọi là "hiểu biết".
 
 ## 3. 
 Thực ra nhận thức là một quá trình dài, có nhiều mức, giai đoạn mà loài người cho đến nay vẫn đang sờ soạng, chưa định lượng được. Chữ Hán đã bắt đầu sử dụng các chữ khác nhau như cảm, xúc, nhận, tỉnh, giác, tri, thức, trí, ngộ, thông, niệm, định, tuệ. Các nhà sư Việt Nam vì không hài lòng với chữ "tuệ" với nghĩa đã sử dụng quá mòn trong đời sống nên bịa ra thêm chữ "huệ" để mô tả một mức cao hơn. Thực ra "huệ" và "tuệ" chỉ là hai phiên âm của cùng một chữ Hán. Huệ ít thông dụng hơn nên có vẻ thiêng liêng, thần bí. Rồi cũng trong chữ Hán, người ta có thể pha trộn các chữ trên để tạo thành các "hợp chất" mới: "xúc nhận", "cảm nhận", "cảm xúc", "nhận thức", "tri thức", "tri nhận", "tri giác",... để mô tả nhiều trạng thái ở các mức độ, sắc thái khác nhau hơn mà thuật ngữ Phật học bằng chữ Phạn và chữ Pali mới có.
@@ -30,7 +28,7 @@ a. Cảm là sense: mới có các tín hiệu đầu tiên như trong "ca
 
 b. Giác: tín hiệu vật lý được chuyển thành dữ liệu, có thể lưu trữ, so sánh với các định dạng khác nhau. Rõ ràng giác cũng có chỗ nhiều mức khác nhau.
 
-c. Xúc như trong touched có sự xúc động "moved" tạo hiệu ứng trong tâm lý. Nếu phân loại thô, có thể coi xúc là một trạng thái đặc biệt của "giác". Nói như ngôn ngữ nhà Phật, xúc có liên quan đến "tưởng".
+c. Xúc như trong touched có sự xúc động "moved" tạo hiệu ứng trong tâm lý. Nếu phân loại thô, có thể coi xúc là một trạng thái đặc biệt của "giác". Nói như ngôn ngữ nhà Phật, xúc có liên quan đến "tưởng".
 
 d. "Tri" là nhận biết (get to know- mới biết, mới quen), "nhận" có 2 mức. Thấp là nhận biết, nhận dạng (recognize) cao là nhận thức (perceive).
 

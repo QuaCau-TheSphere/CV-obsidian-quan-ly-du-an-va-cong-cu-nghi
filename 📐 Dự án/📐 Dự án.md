@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2023-10-28T22:40
-updated: 2026-11-19T15:31
+updated: 2026-12-03T12:01
 ---
 > [!info] Bài chi tiết
 >[[Mô tả dự án|Phá vỡ silo thông tin, nắm bắt nhu cầu các bên và sử dụng các nguồn tài nguyên cộng đồng hiệu quả: vai trò của các phần mềm ghi chú động lưu dữ liệu tại máy người dùng và ở định dạng đơn giản]]
@@ -37,6 +37,9 @@ Nhà nghiên cứu
 
 ## Giả định
 ## Các hoạt động chính
+### Vận động chính sách
+[[Một số suy nghĩ sau khi tham gia hội thảo định hướng về phát triển ngành công nghệ số]]
+
 ### Xây dựng các kho tài nguyên chung
 - Làm khảo sát về kho địa điểm gặp mặt cho người làm phi lợi nhuận, các ý tưởng kiếm tiền
 - Thảo luận với các đối tác về việc xây dựng mạng kết nối nhu cầu (của riêng họ hoặc tham gia vào hệ thống chung)
