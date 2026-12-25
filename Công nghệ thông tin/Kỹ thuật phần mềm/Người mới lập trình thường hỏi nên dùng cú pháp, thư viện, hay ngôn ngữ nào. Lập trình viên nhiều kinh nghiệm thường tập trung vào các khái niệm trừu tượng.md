@@ -3,7 +3,7 @@ share: true
 created: 2023-05-26T14:51
 updated: 2026-05-12T23:39
 ---
-[[Lập trình thực ra là dùng ẩn dụ]]
+[[Lập trình thực ra là một chồng các ẩn dụ xếp chồng lên nhau]]
 
 Nguồn:: [[Maggie Appleton]], [MA 12: Maggie Appleton on Embodiment Through Metaphors - Maintainers Anonymous](https://maintainersanonymous.com/metaphor/#t=46:08)
 

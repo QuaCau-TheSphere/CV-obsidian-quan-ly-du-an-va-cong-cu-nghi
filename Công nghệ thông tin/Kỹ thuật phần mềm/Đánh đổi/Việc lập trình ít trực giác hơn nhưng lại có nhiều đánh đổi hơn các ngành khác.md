@@ -10,7 +10,7 @@ description: Đâu là những đánh đổi phổ biến trong việc phát tri
 ---
 
 Khái niệm:: [[Đánh đổi]], [[Trực giác]]
-Đó chính là lý do [[Lập trình thực ra là dùng ẩn dụ]], vì [[Ẩn dụ là cách ta hiểu code bằng cơ thể]]
+Đó chính là lý do [[Lập trình thực ra là một chồng các ẩn dụ xếp chồng lên nhau]], vì [[Ẩn dụ là cách ta hiểu code bằng cơ thể]]
 [[Các ngành khác đều làm việc với những vật thể cụ thể trong không gian. Chỉ có ngành lập trình là không có điều đó]]
 
 [[Học lập trình nhức đầu hơn học các ngành khác vì nó có quá nhiều đánh đổi, đồng thời cũng kém tính vận động trong không gian hơn, nên ta ít có khả năng nảy sinh trực giác hơn]]

@@ -1,10 +1,8 @@
 ---
 share: true
-updated: 2026-11-17T16:07
+updated: 2026-12-08T14:49
 created: 2026-11-26T13:55
 ---
-<% tp.file.cursor() %>
-
 ```dataview
 LIST rows.file.link
 WHERE contains(khái-niệm, [[]])

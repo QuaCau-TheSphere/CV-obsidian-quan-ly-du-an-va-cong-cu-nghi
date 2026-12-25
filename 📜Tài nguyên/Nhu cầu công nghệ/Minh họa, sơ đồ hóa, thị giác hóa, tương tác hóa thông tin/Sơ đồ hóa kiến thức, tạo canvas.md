@@ -1,9 +1,9 @@
 ---
 share: true
 created: 2024-10-18T12:41
-updated: 2026-06-05T13:02
+updated: 2026-12-07T15:16
 aliases:
-  - Sơ đồ kiến thức, canvas, mindmap
+  - Sơ đồ kiến thức, canvas, mindmap, rich picture
 description: Thể hiện bức tranh toàn cảnh giữa các lập luận, ý tưởng
 ---
 Cơ bản là để nghĩ tốt hơn

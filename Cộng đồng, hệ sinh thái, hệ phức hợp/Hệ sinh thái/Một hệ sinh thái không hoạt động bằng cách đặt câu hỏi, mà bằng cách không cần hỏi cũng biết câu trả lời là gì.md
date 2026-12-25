@@ -3,7 +3,7 @@ share: true
 created: 2023-05-26T14:51
 updated: 2026-05-12T23:39
 ---
-Khái niệm:: [[Hệ sinh thái]], [[Hỏi]]
+Khái niệm:: [[Hệ sinh thái]], [[Hỏi, phản tư]]
 [[Để một hệ sinh thái hoạt động thực sự hiệu quả thì lượng năng lượng dành ra để nắm bắt tín hiệu của môi trường phải giảm tới mức gần như bằng 0]]
 
 [[Kể cả khi có được một tài liệu chắc chắn sẽ trả lời câu hỏi của ta, thì ta cũng thường không sẵn sàng để đọc nó]]

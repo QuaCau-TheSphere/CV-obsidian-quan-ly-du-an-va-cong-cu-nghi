@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2023-09-05T16:17
-updated: 2026-11-23T15:56
+updated: 2026-12-11T12:16
 aliases:
   - Về chữ Nguồn
 ---
@@ -20,3 +20,5 @@ Không có nguồn có thể là thiếu nguồn, có thể là tự nghĩ
 do thay đổi nhiều lần nên cách dùng cũng lộn xộn
 
 Không tách bạch vì bản mẫu được tự động áp vào, và vì cần viết xuống ngay nên không có đầu óc để chỉnh
+
+Nói chung khi nào viết bài hoàn chỉnh thì mới làm cho đúng tiêu chuẩn. Còn ở đây thì chỉ là dạng ghi nhanh

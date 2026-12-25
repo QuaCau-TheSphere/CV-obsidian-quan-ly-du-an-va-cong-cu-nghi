@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2025-07-14T15:00
-updated: 2026-11-27T16:45
+updated: 2026-12-22T21:09
 ---
 Lĩnh vực:: [[📜Tài nguyên/Lĩnh vực/Thiết kế hòa nhập/Thiết kế hòa nhập|Thiết kế hòa nhập]]
 
@@ -13,6 +13,9 @@ Lĩnh vực:: [[📜Tài nguyên/Lĩnh vực/Thiết kế hòa nhập/Thiết k�
 [Luật Người khuyết tật cần bản "cập nhật" cho kỷ nguyên số](https://daibieunhandan.vn/luat-nguoi-khuyet-tat-can-ban-cap-nhat-cho-ky-nguyen-so-10442424.html)
 
 Trước đây có bản đồ tiếp cận D.Map hướng đến việc thu thập những địa điểm phù hợp cho người khuyết tật nhưng dự án đã thất bại. [[Nơi gặp mặt trực tiếp|Kho địa điểm để chọn nơi gặp mặt]] được ra đời để giải quyết những vấn đề nó không giải quyết được. Đọc [[Lý do ra đời và hệ quả|Lý do ra đời kho địa điểm để chọn nơi gặp mặt, và hệ quả của những lý do đó]] để hiểu rõ hơn.
+
+[MỖI ỨNG DỤNG CUNG CẤP NHỮNG... - Vì Một Hà Nội Đáng Sống](https://www.facebook.com/share/p/1ELxJjySgG/)
+[Công nghệ số & Các nhóm yếu thế: Từ chính sách đến thực tiễn tại Việt Nam \| Tải xuống \| Institute for Policy Studies and Media Development](https://ips.org.vn/thu-vien/cong-nghe-so-cac-nhom-yeu-the-tu-chinh-sach-den-thuc-tien-tai-viet-nam-ct307.html)
 
 ## Khuyết tật vận động
 [DRD TUYỂN DỤNG TƯ VẤN HỆ THỐNG QUẢN LÝ DỮ LIỆU VỀ NGƯỜI KHUYẾT TẬT VÀ ĐỐI TÁC](https://www.drdvietnam.org/vi/viec-lam-tin-hoat-dong/19270-drd-tuyen-dung-tu-van-he-thong-quan-ly-du-lieu-ve-nguoi-khuyet-tat-va-doi-tac.html)
@@ -27,3 +30,6 @@ Trước đây có bản đồ tiếp cận D.Map hướng đến việc thu th�
 
 Timo, momo nghe nói là hỗ trợ chương trình đọc màn hình tốt
 
+[Google Forms](https://docs.google.com/forms/d/e/1FAIpQLSeg8ja39rndn5hk2NtXrXuiYB41IWKmIdy7FWdiEUAF7n4xkA/viewform)
+
+[[Một hệ thống thông tin có thể chào đón người khuyết tật được tới đâu|Một hệ thống thông tin có thể chào đón người khuyết tật được tới đâu?]]

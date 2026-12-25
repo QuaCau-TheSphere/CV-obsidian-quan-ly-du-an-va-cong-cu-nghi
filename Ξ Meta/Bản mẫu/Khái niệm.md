@@ -1,6 +1,7 @@
 ---
 share: true
-updated: 2026-11-17T16:07
+created: <% tp.date.now("YYYY-MM-DDTHH:mm" ) %>
+updated: <% tp.date.now("YYYY-MM-DDTHH:mm" ) %>
 ---
 <% tp.file.cursor() %>
 

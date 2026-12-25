@@ -1,7 +1,9 @@
 ---
 share: true
 created: 2025-09-26T10:25
-updated: 2026-09-30T13:37
+updated: 2026-12-07T15:14
+aliases:
+  - trực quan hóa
 ---
 Đọc tổng quan trên Wikipedia: [Visualization (graphics)](https://en.wikipedia.org/wiki/Visualization_(graphics))
 

@@ -3,7 +3,7 @@ share: true
 created: 2023-10-22T21:45
 updated: 2026-07-10T20:04
 ---
-Khái niệm:: [[Hỏi]], [[Gánh nặng nhận thức]]
+Khái niệm:: [[Hỏi, phản tư]], [[Gánh nặng nhận thức]]
 Lý do:: [[Nội việc đặt câu hỏi thôi đã đủ áp lực rồi, chứ đừng nói đến việc đi google hay đặt câu hỏi tốt hơn]]
 [[Kể cả khi có được một tài liệu chắc chắn sẽ trả lời câu hỏi của ta, thì ta cũng thường không sẵn sàng để đọc nó]]
 [[Mỗi một thắc mắc đều làm tăng thêm khối lượng nhận thức mà chúng ta có trong tâm trí, qua đó làm phân tán sự tập trung của ta khỏi thứ mà ta định làm]]

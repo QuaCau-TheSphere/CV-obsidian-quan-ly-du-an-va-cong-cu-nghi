@@ -10,5 +10,5 @@ Khả năng mong chờ những trải nghiệm tích cực cũng ngày càng đ�
 
 Trích từ:: [Vì sao chúng ta thích mua sách dù chưa đọc \| Znews.vn](https://znews.vn/vi-sao-chung-ta-thich-mua-sach-du-chua-doc-post1681952.html)
 
-[[Email không được sinh ra để trao đổi thông tin, mà là để làm todo list]]
+[[Email không được sinh ra để trao đổi thông tin, mà là để làm danh sách những việc cần làm]]
 [[Chúng ta săn tìm và tích trữ thông tin giống như săn tìm và tích trữ lương thực]]. [[Hiểu biết sâu làm ta thấy khoái cảm]]

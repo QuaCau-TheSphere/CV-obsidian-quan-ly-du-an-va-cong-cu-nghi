@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2023-09-05T16:17
-updated: 2026-09-05T20:24
+updated: 2026-12-25T15:31
 ---
 [[Thúc đẩy sự hợp tác giữa các thành viên trong mạng lưới]]
 Nhưng dù là dùng giải pháp nào thì điểm chung đều là dữ liệu nằm trên nền tảng của đơn vị quản lý, và người quản trị sẽ gánh hết toàn bộ khâu nhập liệu. Điều này làm cho các thành viên còn lại phụ thuộc vào họ, và họ trở thành một trung tâm, dù cho mong muốn xây dựng hệ thống này ban đầu là để tạo ra một môi trường phi trung tâm.
@@ -20,8 +20,8 @@ Dù có thu phí , nếu không thì rồi sẽ bị lạc hậu.
 [CTA Ecosystem Map • Kumu](https://kumu.io/collaborativetech/cta-ecosystem-map)
 ```dataview
 LIST rows.file.link
-FROM "⚡Hiểu biết sâu/Cộng đồng, hệ sinh thái, hệ phức hợp/Hệ sinh thái"
-Group by split(file.folder, "/")[3]
+FROM "Cộng đồng, hệ sinh thái, hệ phức hợp/Hệ sinh thái"
+Group by split(file.folder, "/")[2]
 ```
 [[Phát triển cộng đồng]]
 [[❓Mọi thành viên trong mạng lưới vẫn có thể sống khi bị cô lập, nhưng không chắc là vậy với hệ sinh thái]]

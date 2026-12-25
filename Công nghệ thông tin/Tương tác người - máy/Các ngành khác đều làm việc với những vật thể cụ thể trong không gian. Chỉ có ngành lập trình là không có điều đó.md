@@ -4,7 +4,7 @@ created: 2023-09-05T16:17
 updated: 2026-05-12T23:39
 ---
 Khái niệm:: [[Không gian]], [[Vật thể]]
-Đó chính là lý do [[Lập trình thực ra là dùng ẩn dụ]], vì [[Ẩn dụ là cách ta hiểu code bằng cơ thể]]
+Đó chính là lý do [[Lập trình thực ra là một chồng các ẩn dụ xếp chồng lên nhau]], vì [[Ẩn dụ là cách ta hiểu code bằng cơ thể]]
 
 Đây cũng là lý do [[Ngành kỹ thuật phần mềm không có một ngôn ngữ thị giác chung]]. Hệ quả của việc này là [[Khi lạc trong một thành phố, ta mở bản đồ lên coi và định vị được bức tranh tổng thể. Khi lạc trong code, ta mở UML lên và càng thấy rối hơn]]
 [[Khi đang dành tâm trí cho một công việc nhưng phải tạm hoãn giữa chừng để học một công cụ, ta sẽ không nhức đầu khi đó là công cụ vật lý, nhưng lại nhức đầu khi đó là công cụ số]] 

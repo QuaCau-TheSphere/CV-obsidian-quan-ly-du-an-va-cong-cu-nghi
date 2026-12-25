@@ -1,6 +1,6 @@
 ---
 created: 2026-12-02T12:27
-updated: 2026-12-03T13:03
+updated: 2026-12-19T15:45
 share: true
 blog: draft
 ---
@@ -14,23 +14,24 @@ Tài chính tiếp cận. Vậy tại sao không dùng các sản phẩm tự do
 Có cái nào mà dù có số hóa bao nhiêu cũng không làm được không? Từ đó gây ra những ngộ nhận rằng dữ liệu là đúng, toàn năng. Có gây ra phản tác dụng nào không. 
 
 ## Vấn đề chưa nói ra
+Ai là người chịu tác động? Việc này sẽ gây ra những bất cập nào lên cấu trúc kinh tế - xã hội?
+Đừng để tạo thành gánh nặng cho, mà trong kinh tế học gọi là ngoại tác
 Đừng bỏ quên những thứ đó
 Không bỏ qua các nghiên cứu định tính, nhân học. Tìm hiểu về triết lý của
 
+Một số ví dụ: 
+- Môi trường, tư duy, tự mình suy nghĩ. Liệu rằng có nên có một số lĩnh vực nên cấm dùng AI hay không? Như ở Úc thì họ cấm dùng trong dạy học
+- Gần 50% doanh nghiệp ở VN mua giải pháp chuyển đổi số xong rồi không dùng tới. Vậy thì lần này có gì khác? [[Việc đổi mới sáng tạo bắt đầu bằng việc mỗi người có thể tự mình điều khiển được máy tính, chứ không phải có thêm một sản phẩm no code hay AI nữa]]
+- Thước đo, hoặc vấn đề của thước đo:
+	- [[Chỉ số ta theo đuổi phải là chỉ số về giá trị của sản phẩm đối với người dùng, không phải là tăng trưởng]]
+	- [[Khi một phép đo trở thành mục tiêu, nó thường mất đi sự hiệu quả của nó|Định luật Goodhart: "Khi một phép đo trở thành mục tiêu, nó thường mất đi sự hiệu quả của nó"]]
 Đó là nhu cầu của các lãnh đạo, hay là nhu cầu của SME? 
 
-Đừng để tạo thành gánh nặng cho, mà trong kinh tế học gọi là ngoại tác
-
-Môi trường, tư duy, tự mình suy nghĩ. Liệu rằng có nên có một số lĩnh vực nên cấm dùng AI hay không? Như ở Úc thì họ cấm dùng trong dạy học
-
-Gần 50% doanh nghiệp ở VN mua giải pháp chuyển đổi số xong rồi không dùng tới. Vậy thì lần này có gì khác?
-[[Việc đổi mới sáng tạo bắt đầu bằng việc mỗi người có thể tự mình điều khiển được máy tính, chứ không phải có thêm một sản phẩm no code hay AI nữa]]
+[[Tệp người dùng dữ liệu càng rộng thì càng cần phi bối cảnh hóa dữ liệu]]
+[[Sự khác nhau giữa công nghệ thông tin và chuyển đổi số]]
 xây dựng các nhóm 
 
-Thước đo, hoặc vấn đề của thước đo:
-- [[Chỉ số ta theo đuổi phải là chỉ số về giá trị của sản phẩm đối với người dùng, không phải là tăng trưởng]]
-- [[Khi một phép đo trở thành mục tiêu, nó thường mất đi sự hiệu quả của nó|Định luật Goodhart: "Khi một phép đo trở thành mục tiêu, nó thường mất đi sự hiệu quả của nó"]]
-
+Không chỉ là chọn giải pháp nào, mà là chọn giá trị nào
 
 - [[Một hệ thống thông tin có thể chào đón người khuyết tật được tới đâu|Một hệ thống thông tin có thể chào đón người khuyết tật được tới đâu?]]
 - [Tại sao bác sĩ ghét máy tính của họ](https://www.newyorker.com/magazine/2018/11/12/why-doctors-hate-their-computers) 
@@ -48,3 +49,7 @@ Bản thân quy trình nhận tham luận vẫn là sao chép từ Word. Vậy �
 [Phần 5 - Minh họa thực tế \| Chiến lược, kiến trúc, quản trị dữ liệu công](https://opendigitransform.gitbook.io/govdata/noi-dung-cac-chuyen-de/chuyen-de-8-kien-truc-mien-du-lieu-va-doi-moi-sang-tao/phan-5-minh-hoa-thuc-te)
 
 [[📐 Dự án]]
+
+[Nhiều ứng dụng công nghệ cảnh báo thiên tai, sao cấp xã vẫn lúng túng](https://tiasang.com.vn/nhieu-ung-dung-cong-nghe-canh-bao-thien-tai-sao-cap-xa-van-lung-tung-5153142.html)
+
+[DIỄN ĐÀN KINH DOANH 2026: Tháo gỡ điểm nghẽn, tạo nền tảng phát triển kinh tế số](https://diendandoanhnghiep.vn/dien-dan-kinh-doanh-2026-thao-go-diem-nghen-tao-nen-tang-phat-trien-kinh-te-so-10183319.html?gidzl=Xp6B3_PTlmE9AeCF-4Mt1eWhY0xlGk1Ma7dUMEaMub72Tzm9lqlc0vCbYbwvI-5SmdIA13T9MGqx_Lgt00)

@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2025-12-31T11:01
-updated: 2026-11-11T00:44
+updated: 2026-12-21T16:31
 ---
 # Khi nào thì Google Sheet hoặc Notion không phù hợp để dùng?
 Theo dõi protocol quan trọng
@@ -80,3 +80,5 @@ Nhưng vấn đề là bạn khó mà chuyển đổi từ SaaS sang giải phá
 
 
 Lĩnh vực:: [[📜Tài nguyên/Lĩnh vực/Thiết kế hòa nhập/Thiết kế hòa nhập]]
+
+[[Tự trị dữ liệu, local-first, phần mềm dẻo]]

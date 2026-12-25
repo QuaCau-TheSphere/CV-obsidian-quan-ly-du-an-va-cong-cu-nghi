@@ -61,7 +61,7 @@ Làm sao để các chương trình ghi chú có cả instruction, mental model,
 ## Nơi thảo luận
 ![](https://i.imgur.com/pvuBJff.png)
 
-Lĩnh vực:: [[Hệ thống thông tin]], [[Xây dựng mạng lưới, hệ sinh thái]]
+Lĩnh vực:: [[Hệ thống thông tin, hệ thống quản trị]], [[Xây dựng mạng lưới, hệ sinh thái]]
 Nhu cầu công nghệ:: [[Tài liệu động]]
 Khái niệm:: [[Không biết]]
 [[Cứt bò cứt ngựa trong thời đại dữ liệu]]

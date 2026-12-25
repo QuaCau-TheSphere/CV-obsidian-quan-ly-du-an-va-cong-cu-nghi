@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-09-19T16:15
-updated: 2026-11-26T13:55
+updated: 2026-12-08T14:51
 ---
 Khái niệm:: [[Hiệu quả]], [[Kiến thức, tri thức]]
 
@@ -19,3 +19,6 @@ Liệt kê các nhu cầu của họ trước khi đến, rồi chấm điểm t
 
 [[Một số suy nghĩ về một buổi chuyên đề về dữ liệu trong giáo dục]]
 [[❓Các dự án giáo dục đo lường mức độ thành công của mình thế nào]]
+[[Nỗi ám ảnh với sự hiệu quả có thể đến từ nỗi sợ chết]]
+[[Làm sao tận dụng hiệu quả thời gian họp trực tiếp]]
+[[Sự hiệu quả của các dự án kết nối nguồn lực]]

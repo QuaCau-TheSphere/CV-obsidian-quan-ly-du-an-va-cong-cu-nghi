@@ -70,7 +70,7 @@ Bỏ qua những thứ đã làm, kém kích thích.
 Có thể đo lường sự quan tâm 
 
 ## Nhược điểm 
-[[Việc nghe - nói tốn ít năng lượng hơn là đọc - viết]]
+[[Việc đọc, viết đem lại hiệu quả về mặt nội dung hơn là nghe, nói, nhưng lại tốn năng lượng để bắt đầu hơn]]
 [[Kể cả khi có được một tài liệu chắc chắn sẽ trả lời câu hỏi của ta, thì ta cũng thường không sẵn sàng để đọc nó]]
 Các bài viết trên web thường là nháp chứ ko hẳn là các bài đóng gói hoàn chỉnh, nên người chỉ cần có một câu trả lời đơn giản thì khó mà có được từ Nhật.
 

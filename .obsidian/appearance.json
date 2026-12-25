@@ -8,5 +8,6 @@
     "MCL Wide Views"
   ],
   "autoFullScreen": true,
-  "showRibbon": true
+  "showRibbon": false,
+  "nativeMenus": false
 }

@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-01-16T12:53
-updated: 2026-12-01T22:18
+updated: 2026-12-23T20:46
 blog: working
 aliases:
   - Người làm dữ liệu nói gì về các hạn chế của dữ liệu?
@@ -548,3 +548,15 @@ Sự không chính xác của dữ liệu có là gì, khi mà ta có rất nhi�
 tức là dù thuật toán đã dự đoán được sự nổi loạn của người dùng, thì sự nổi loạn đó cũng thể hiện là mình ko bị thuật toán kiếm soát?
 anh nghĩ là nó thể hiện sự thành công của thuật toán. Nhưng cũng có thể xem là lúc đó nó cũng đã thành công trong việc phục vụ con người chứ ko phải kiểm soát con người :-?
 hiện tại thì thuật toán vẫn còn phục vụ tư bản, nên sự phản kháng chắc vẫn đc xem là thất bại của thuật toán. Để gọi là nó thành công thì chắc nó phải ko phục vụ tư bản?
+
+Điều gì ở dữ liệu mà kể cả khi đã tính đến xác suất thống kê vẫn chưa đủ để tránh được các vấn đề của dữ liệu?
+Thứ gì mô hình dự đoán khác với quan sát thì thành x
+
+Chẳng lẽ người làm dữ liệu không biết tới những điều này sao? Hay nói cách khác, ai là người biết những điều này, và nếu các vấn đề của dữ liệu vẫn còn đó dù họ đã nhận thức ra được thì là vì sao?
+ISO nói gì về những điều này
+Các chỉ trích chỉ tập trung nói về điểm yếu khó mà tránh khỏi của phương pháp lấy mẫu, hơn là bản thân cách xử lý.  Và họ vượt qua điều này bằng việc kiểm tra chéo với các bộ dữ liệu khác. Nên có lẽ như vậy là tạm chấp nhận được, và niềm tin rằng dữ liệu sẽ cho ta biết sự thật chưa bị đánh bật khỏi tâm trí, miễn rằng còn kiểm tra chéo với nhau. Trong khi người tìm lỗi phải vận hành trên một giả định rằng nó vốn sẽ không thể cho ta biết sự thật.
+
+Nền tảng lý luận về ESG đã được xây dựng vững chắc qua các phương thức đo lường quốc tế (Liang et al., 2025), điển hình ở Sáng kiến Báo cáo Toàn cầu (GRI) và Hội đồng Tiêu chuẩn Kế toán Bền vững (SASB). 
+Khác biệt với CSR truyền thống khó lượng hóa, các chỉ số ESG được chuẩn hóa qua các hệ thống như GRI hay SASB để nhà đầu tư đưa ra quyết định dựa trên dữ liệu (Majekodunmi, 2025). Tại Việt Nam, xu hướng này đang phát triển qua các văn bản như Thông tư số 96/2020/TT-BTC (Bộ Tài chính, 2020), yêu cầu công bố thông tin phát triển bền vững. Tuy nhiên, việc thực thi ESG hiện nay tại thị trường nội địa vẫn mang nặng tính hình thức do thiếu các chuẩn mực kế toán và kiểm toán dành riêng cho dữ liệu phi tài chính (Ilori et al., 2023), tạo nên sự bất đối xứng thông tin nghiêm trọng giữa doanh nghiệp và thị trường.
+
+

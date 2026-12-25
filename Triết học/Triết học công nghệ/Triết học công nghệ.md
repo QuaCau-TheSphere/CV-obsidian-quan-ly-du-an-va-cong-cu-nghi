@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2023-09-05T16:17
-updated: 2026-11-21T15:26
+updated: 2026-12-11T20:10
 ---
 Khái niệm:: [[Triết học]]
 
@@ -18,4 +18,4 @@ WHERE file.name != this.file.name
 
 [[Những app quản lý công việc mang trong mình những giá trị văn hoá]]
 
-Nguồn:: ![Moral Machines: Social Values, Technology, and Critical Constructivism | with Andrew Feenberg - YouTube](https://www.youtube.com/watch?v=XyY7C2nZv6c)
+![Moral Machines: Social Values, Technology, and Critical Constructivism | with Andrew Feenberg - YouTube](https://www.youtube.com/watch?v=XyY7C2nZv6c)

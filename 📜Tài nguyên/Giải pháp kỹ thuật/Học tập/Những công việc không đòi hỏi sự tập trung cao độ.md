@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-03-11T14:35
-updated: 2026-11-26T21:17
+updated: 2026-12-06T01:39
 description: Liệu có những công việc nào mà làm đa nhiệm được tốt không?
 cssclasses:
   - wide-table
@@ -48,14 +48,15 @@ Có nhiều lý do khiến cho một người không tập trung cao độ để
 | Ngồi quán cà phê để người khác thao tác máy và cần gì thì hỏi được | ❌           | ❌            | ✔            | ❌             | ✔           |
 | Làm tiếp tân, bảo vệ                                               | ❌           | ❌            | ✔            | ❌             | ✔           |
 
-| Khả năng đạt được →<br>Tình huống ↓                                                  | Suy nghĩ sâu | Tập trung xem | Màn hình lap | Tập trung nghe | Gõ bàn phím |
-| ------------------------------------------------------------------------------------ | ------------ | ------------- | ------------ | -------------- | ----------- |
-| Nhức đầu do đi nắng                                                                  | ❌           | ✔             | ✔            | ✔              | ✔           |
-| Bên ngoài hát hò om sòm                                                              | ❌           | ✔             | ✔            | ✔              | ✔           |
-| Mệt do đi ra ngoài cả ngày                                                           | ❌           | ✔             | ✔            | ✔              | ✔           |
-| Nhức đầu do có quá nhiều thứ khiến mình phải nghĩ cùng lúc                           | ❌           | ✔             | ✔            | ✔              | ✔           |
-| Buồn ngủ nhưng thà không ngủ còn hơn                                                 | ❌           | ✔             | ✔            | ✔              | ✔           |
-| Buổi chiều không làm việc được                                                       | ❌           | ❌            | ✔            | ❌             | ✔           |
+| Khả năng đạt được →<br>Tình huống ↓                        | Suy nghĩ sâu | Tập trung xem | Màn hình lap | Tập trung nghe | Gõ bàn phím |
+| ---------------------------------------------------------- | ------------ | ------------- | ------------ | -------------- | ----------- |
+| Nhức đầu do đi nắng                                        | ❌           | ✔             | ✔            | ✔              | ✔           |
+| Bên ngoài hát hò om sòm                                    | ❌           | ✔             | ✔            | ✔              | ✔           |
+| Mệt do đi ra ngoài cả ngày                                 | ❌           | ✔             | ✔            | ✔              | ✔           |
+| Nhức đầu do có quá nhiều thứ khiến mình phải nghĩ cùng lúc | ❌           | ✔             | ✔            | ✔              | ✔           |
+| Buồn ngủ nhưng thà không ngủ còn hơn                       | ❌           | ✔             | ✔            | ✔              | ✔           |
+| Buổi chiều không làm việc được                             | ❌           | ❌            | ✔            | ❌             | ✔           |
+| Thấy sức tập trung bị kém, đọc tí là thấy mệt                                                           |              |               |              |                |             |
 
 ## Những điều có thể làm trong các tình huống khác nhau
 ### Không cần suy nghĩ sâu, không cần tập trung nghe
@@ -171,3 +172,16 @@ Những thứ siêu gây chú ý: phim, tư liệu lịch sử
 
 ### Buổi chiều không làm việc được
 Nghe nhạc
+
+
+## Các thể loại video
+### Cung cấp thông tin
+- Phân tích trừu tượng, cần nhìn liên tục: triết, toán, chính trị
+- Phân tích dễ nắm bắt, cần nhìn liên tục: thời sự, khoa học thường thức, du ký 
+- Phân tích dễ nắm bắt, không cần nhìn liên tục: bài nói chuyện về lịch sử, văn hóa, phỏng vấn, tiểu sử, quan điểm cá nhân
+- Thông tin thô, cần nhìn liên tục: video chiến trường
+
+### Thư giãn
+- Cần nhìn liên tục: du ký, game, thể thao cạnh tranh, video nhạc, biểu diễn sân khấu vận động, phim, nghệ thuật 
+- Không cần nhìn liên tục: thể thao sức bền, phong cảnh, nhạc minh họa bằng trang, biểu diễn ngồi một chỗ
+- Không cần nhìn, ngắt lúc nào cũng được: nhạc

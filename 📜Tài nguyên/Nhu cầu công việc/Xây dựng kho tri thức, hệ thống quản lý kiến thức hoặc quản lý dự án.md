@@ -5,7 +5,7 @@ updated: 2026-11-11T21:30
 aliases:
   - Xây dựng hệ thống quản lý
 ---
-Lĩnh vực:: [[Hệ thống thông tin]]
+Lĩnh vực:: [[Hệ thống thông tin, hệ thống quản trị]]
 Nhu cầu công nghệ:: [[Hệ thống quản lý kiến thức]]
 Nhu cầu công nghệ:: [[Viết tài liệu đặc tả yêu cầu]]
 

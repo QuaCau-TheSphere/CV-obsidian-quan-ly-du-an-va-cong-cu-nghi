@@ -13,6 +13,7 @@ Khái niệm:: [[Gánh nặng nhận thức|Nhức đầu]], [[Diễn giải, đ
 [[Về mặt nhận thức, con người tương lai của chính mình không liên quan gì đến mình]]
 [[Có những câu hỏi ta rất muốn có câu trả lời nhưng mãi mà vẫn chưa đi google]]
 [[Nội việc đặt câu hỏi thôi đã đủ áp lực rồi, chứ đừng nói đến việc đi google hay đặt câu hỏi tốt hơn]]
-[[Việc nghe - nói tốn ít năng lượng hơn là đọc - viết]]
+[[Việc đọc, viết đem lại hiệu quả về mặt nội dung hơn là nghe, nói, nhưng lại tốn năng lượng để bắt đầu hơn]]
 Nguồn:: [[Tự ngẫm nghĩ, trải nghiệm]]
 [The Academic Knowledge Management (AKM) system that 10x’d my research productivity | Chris Lovejoy](https://www.chrislovejoy.me/akm)
+[[Ta ít khi tìm hiểu cách một thứ hoạt động thế nào khi nó vẫn làm tốt nhiệm vụ của nó]]
